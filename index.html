@@ -118,6 +118,34 @@ details.opt>summary:focus-visible{outline:2px solid var(--accent)}
 .bar .l{font-size:13px;color:var(--muted)} .bar .l b{display:block;color:var(--ink);font-size:14px}
 .bar .v{font-family:var(--f-head);font-weight:700;font-size:26px;color:var(--accent);font-variant-numeric:tabular-nums}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.person{margin:10px 0 14px;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--surface)}
+#printView{display:none}
+@media print{
+  @page{margin:14mm}
+  html,body{background:#fff!important}
+  .gate,.bar,.wrap>*:not(#printView){display:none!important}
+  #app{padding:0!important;margin:0!important;min-height:0!important}body{padding:0!important;min-height:0!important}
+  .wrap{max-width:none!important;padding:0!important;margin:0!important}
+  #printView{display:block!important;font:11pt/1.35 system-ui,Arial,sans-serif}
+  #printView,#printView *{color:#000!important;background:transparent!important;box-shadow:none!important}
+  #printView h1{font-size:18pt;margin:0 0 2pt}
+  #printView h2{font-size:12pt;margin:14pt 0 4pt;padding-bottom:2pt;border-bottom:1.5pt solid #000;break-after:avoid}
+  #printView .pv-meta{font-size:9pt;margin:0 0 8pt}
+  #printView .pv-fazit{border:1.5pt solid #000;padding:6pt 8pt;margin:6pt 0}
+  #printView .pv-fazit b.big{font-size:15pt}
+  #printView dl{margin:0}
+  #printView dl>div{display:flex;justify-content:space-between;gap:12pt;padding:2pt 0;border-bottom:.5pt solid #bbb;break-inside:avoid}
+  #printView dt,#printView dd{margin:0}
+  #printView dd{text-align:right;white-space:nowrap}
+  #printView dl>div.sum{font-weight:700;border-bottom:1pt solid #000}
+  #printView dl>div.note{font-size:9.5pt}
+  #printView .pv-sec{font-weight:700;border:0;padding-top:6pt}
+  #printView table{break-inside:avoid;width:100%;border-collapse:collapse;font-size:9.5pt}
+  #printView th,#printView td{border:.5pt solid #888;padding:3pt 4pt;text-align:left}
+  #printView tr.best td{font-weight:700}
+  #printView .pv-hint div{margin:3pt 0;font-size:9.5pt}
+  #printView .pv-foot{margin-top:12pt;font-size:8.5pt}
+}
 
 .gate{min-height:100vh;display:grid;place-items:center;padding-block:40px}
 .gate .card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:24px 20px;max-width:380px;width:100%;display:grid;gap:12px}
@@ -165,6 +193,13 @@ details.opt>summary:focus-visible{outline:2px solid var(--accent)}
 
 <h2>Deine Angaben</h2>
 <p class="sub">Die Felder speichert die App nur auf diesem Gerät. <span class="example" id="exNote">Vorausgefüllt mit Beispielwerten – bitte überschreiben.</span></p>
+<div class="person" id="persBox">
+  <div class="row2">
+    <div class="f"><label for="persSel">Gespeicherte Person</label><select id="persSel"></select><span class="help">Auswählen lädt die Angaben dieser Person.</span></div>
+    <div class="f"><label for="persName">Name</label><input type="text" id="persName" autocomplete="off" placeholder="z. B. Jörg"><span class="help" id="persMsg" aria-live="polite">Name eintragen und speichern – dann kannst du mehrere Personen berechnen.</span></div>
+  </div>
+  <div class="btnrow" style="margin:10px 0 0"><button class="btn primary" id="persSave" type="button">Person speichern</button><button class="btn" id="persDel" type="button">Person löschen</button></div>
+</div>
 <div class="docs">
   <b>📄 Diese Unterlagen brauchst du – sonst ist das Ergebnis nicht aussagekräftig</b>
   <ol>
@@ -287,7 +322,8 @@ details.opt>summary:focus-visible{outline:2px solid var(--accent)}
   <p class="sub" style="margin:0">Diese Liste liegt nur auf diesem Gerät.</p>
   <div class="types" style="border-top:0"><table id="admList"></table></div>
 </section>
-<div class="btnrow"><button class="btn" id="btnClear" type="button">Alle Felder leeren</button><button class="btn" id="btnExample" type="button">Beispielwerte laden</button></div>
+<div class="btnrow"><button class="btn" id="btnClear" type="button">Alle Felder leeren</button><button class="btn" id="btnExample" type="button">Beispielwerte laden</button><button class="btn" id="btnPrint" type="button">Drucken / als PDF speichern</button></div>
+<section id="printView" aria-hidden="true"></section>
 <p class="sub" id="clearConfirm" hidden></p>
 
 <h2>Welche Versicherungsjahre zählen?</h2>
@@ -366,6 +402,7 @@ function load(){
 function save(isExample){
   const o={}; FIELDS.forEach(f=>o[f]=$(f).value); Object.assign(o,state); if(isExample) o._example=true;
   try{localStorage.setItem(STORE,JSON.stringify(o))}catch(e){}
+  if(!isExample&&typeof persCur!=="undefined"&&persCur&&PERS[persCur]){PERS[persCur]=o;persStore()}
   if(!isExample) $("exNote").hidden=true;
 }
 
@@ -537,7 +574,7 @@ function calc(){
   const r=compute();
   const bd=$("breakdown"), tb=$("typesTbl"), v=$("verdict");
   if(r.err){v.className="verdict bad";$("vBadge").textContent="Angaben fehlen";$("vText").textContent=r.err;bd.innerHTML="";tb.innerHTML="";
-    ["nettoBig","bruttoSide","barVal"].forEach(i=>$(i).textContent="–");$("hint").textContent="";return}
+    ["nettoBig","bruttoSide","barVal"].forEach(i=>$(i).textContent="–");$("hint").textContent="";buildPrint(r);return}
   const ok=!!r.best;
   v.className="verdict "+(ok?"ok":"bad");
   $("vBadge").textContent=ok?"Anspruch":"Kein Anspruch";
@@ -570,7 +607,8 @@ function calc(){
   if(r.zusBrutto>0){
     if(r.werk>0){
       h+=row("Werksrente brutto",eur(r.werk));
-      if(!r.priv){h+=row(`− Krankenversicherung (${pct(KZ.kv.allg+r.zus,2)} über ${eur(r.bavFrei)} Freibetrag)`,eur(-r.werkKv),"minus");h+=row("− Pflegeversicherung",eur(-r.werkPv),"minus")}
+      if(!r.priv){ if(r.werk>r.bavFrei){h+=row(`− Krankenversicherung (${pct(KZ.kv.allg+r.zus,2)} über ${eur(r.bavFrei)} Freibetrag)`,eur(-r.werkKv),"minus");h+=row("− Pflegeversicherung",eur(-r.werkPv),"minus")}
+        else h+=row("Kranken- und Pflegeversicherung",`beitragsfrei (bis ${eur(r.bavFrei)})`,"note"); }
     }
     if(r.privR>0) h+=row(`Private Zusatzrente (steuerpflichtig: ${pct(r.ertrag)})`,eur(r.privR));
     h+=row("− zusätzliche Steuer durch die Zusatzrenten",eur(-r.stZusMon),"minus");
@@ -628,7 +666,67 @@ function calc(){
 
   $("aloBox").hidden=state.alo!=="Ja"; $("jobBox").hidden=state.job!=="Ja";
   $("pkvBox").hidden=$("kasse").value!=="Privat versichert"; $("partnerBox").hidden=state.verh!=="Ja";
+  buildPrint(r);
   $("algHelp").textContent=r.algAuto!==null?`Leer = ${r.algAuto} Monate (nach Alter)`:"Leer = nach Alter berechnet";
+}
+
+/* ---------- Personen ---------- */
+const PSTORE="rentenrechner.personen", PCUR="rentenrechner.person";
+let PERS={}, persCur="";
+try{PERS=JSON.parse(localStorage.getItem(PSTORE)||"{}")||{}}catch(e){PERS={}}
+try{persCur=localStorage.getItem(PCUR)||""}catch(e){}
+if(!PERS[persCur]) persCur="";
+function persStore(){try{localStorage.setItem(PSTORE,JSON.stringify(PERS));localStorage.setItem(PCUR,persCur)}catch(e){}}
+function persFill(){
+  const s=$("persSel"); s.innerHTML="";
+  const add=(v,t)=>{const o=document.createElement("option");o.value=v;o.textContent=t;s.appendChild(o)};
+  add("","– neue Person –");
+  Object.keys(PERS).sort((a,b)=>a.localeCompare(b,"de")).forEach(n=>add(n,n));
+  s.value=persCur; $("persName").value=persCur; $("persDel").hidden=!persCur;
+}
+function persApply(src){
+  FIELDS.forEach(f=>{$(f).value=src[f]??""});
+  if(!$("gdb").value)$("gdb").value="0"; if(!$("kasse").value)$("kasse").value="Durchschnitt aller Kassen"; if(!$("kistSatz").value)$("kistSatz").value="0.09";
+  Object.keys(SEG).forEach(k=>state[k]=src[k]??SEG[k]); syncSegs();
+}
+function persMsg(t){$("persMsg").textContent=t}
+
+/* ---------- Druckansicht ---------- */
+function buildPrint(r){
+  const pv=$("printView"); if(!pv) return;
+  if(r.err){pv.innerHTML=`<h1>Rentenberechnung</h1><p>${r.err}</p>`;return}
+  const esc=t=>String(t).replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+  const am=r.S-mi(r.geb)-(r.geb.getDate()>1?1:0), aj=Math.floor(am/12), amo=am%12;
+  const alter=`${aj} Jahre`+(amo?` und ${amo} Monat${amo>1?"e":""}`:"");
+  const ok=!!r.best, b=r.best;
+  let h=`<h1>Rentenberechnung${persCur?" für "+esc(persCur):""}</h1><p class="pv-meta">Erstellt am ${fmtD(new Date())} · Gesetzliche Werte: ${esc(KZ.stand)} · Rentenrechner</p>`;
+  h+=`<div class="pv-fazit">Rentenbeginn <b>${fmtD(fromMi(r.S))}</b> im Alter von <b>${alter}</b><br>`+
+     (ok?`Rentenart: <b>${b.name}</b> · `+(b.abMon>0?`${b.abMon} Monate vorgezogen, ${pct(b.abMon*KZ.abschlagMonat)} Abschlag`:b.zuMon>0?`${b.zuMon} Monate Aufschub, ${pct(b.zuMon*KZ.zuschlagMonat)} Zuschlag`:"ohne Abschlag")+
+       `<br>${$("nettoLbl").textContent}: <b class="big">${eur(r.nettoRente+r.nettoZus)}</b> · Bruttorente ${eur(r.brutto)}`
+       :`Zu diesem Termin besteht <b>kein Rentenanspruch</b>.`+(r.earliestAll?` Frühestens ab ${fmtD(fromMi(r.earliestAll.earliest))} als ${r.earliestAll.name}.`:""))+`</div>`;
+  h+=`<h2>Eckdaten</h2><dl>`+row("Geburtsdatum",fmtD(r.geb))+row("Gewünschter Rentenbeginn",fmtD(fromMi(r.S)))+row("Alter bei Rentenbeginn",alter)+
+     row("Regelaltersgrenze erreicht am",fmtD(fromMi(r.RA)))+(ok?row("Versicherungsjahre bei Rentenbeginn",b.yrs.toLocaleString("de-DE",{maximumFractionDigits:1})+" (nötig: "+b.need+")"):"")+`</dl>`;
+  h+=`<h2>Berechnung pro Monat</h2><dl>${$("breakdown").innerHTML}</dl>`;
+  h+=`<h2>Rentenarten im Vergleich</h2><table>${$("typesTbl").innerHTML}</table>`;
+  if($("hint").innerHTML) h+=`<h2>Hinweise</h2><div class="pv-hint">${$("hint").innerHTML}</div>`;
+  let a="";
+  document.querySelectorAll("details.sec").forEach(sec=>{
+    let rows="";
+    sec.querySelectorAll(".f").forEach(f=>{
+      if(f.closest("[hidden]")||f.hidden) return;
+      const lab=f.querySelector("label"); if(!lab) return;
+      const seg=f.querySelector(".seg"), inp=f.querySelector("input,select"); let v="";
+      if(seg) v=state[seg.dataset.for]||"";
+      else if(inp){ if(inp.tagName==="SELECT"){const o=inp.options[inp.selectedIndex];v=o?o.textContent:""}
+        else if(inp.type==="date"){const d=pd(inp.value);v=d?fmtD(d):""} else v=inp.value; }
+      if(v==="") return;
+      rows+=row(esc(lab.textContent),esc(v));
+    });
+    if(rows){const t=sec.querySelector("summary");a+=`<div class="pv-sec"><dt>${esc(t?t.textContent.replace(/›/g,"").replace(/^\d+/,"").trim():"")}</dt><dd></dd></div>`+rows}
+  });
+  h+=`<h2>Zugrunde liegende Angaben</h2><dl>${a}</dl>`;
+  h+=`<p class="pv-foot">Unverbindliche Modellrechnung in heutigen Werten nach dem Steuer- und Beitragsrecht des Jahres ${KZ.steuerjahr}. Künftige Rentenanpassungen sind nicht enthalten. Verbindliche Auskünfte gibt die Deutsche Rentenversicherung.</p>`;
+  pv.innerHTML=h;
 }
 
 function setStand(src){$("stand").textContent=KZ.stand+(src?"":" (gespeicherter Stand)");$("stand2").textContent=KZ.stand}
@@ -636,14 +734,36 @@ function setStand(src){$("stand").textContent=KZ.stand+(src?"":" (gespeicherter 
 /* ---------- Start ---------- */
 buildSegs(); buildSelects(); load(); syncSegs(); setStand(true); calc();
 FIELDS.forEach(f=>{$(f).addEventListener("input",()=>{save();calc()});$(f).addEventListener("change",()=>{save();calc()})});
+$("btnPrint").addEventListener("click",()=>{calc();window.print()});
+persFill();
+$("persSel").addEventListener("change",()=>{
+  const n=$("persSel").value;
+  if(n&&PERS[n]){persCur=n;persApply(PERS[n]);persMsg(`Angaben von ${n} geladen. Änderungen werden automatisch bei ${n} gespeichert.`)}
+  else{persCur="";persApply({});persMsg("Neue Person: Felder ausfüllen, Namen eintragen und speichern.")}
+  persStore();persFill();save();calc();
+});
+$("persSave").addEventListener("click",()=>{
+  const n=$("persName").value.trim();
+  if(!n){persMsg("Bitte zuerst einen Namen eintragen.");$("persName").focus();return}
+  const o={}; FIELDS.forEach(f=>o[f]=$(f).value); Object.assign(o,state);
+  PERS[n]=o; persCur=n; persStore(); persFill(); save(); calc();
+  persMsg(`${n} gespeichert.`);
+});
+let persDelArmed=false;
+$("persDel").addEventListener("click",()=>{
+  if(!persCur) return;
+  if(!persDelArmed){persDelArmed=true;$("persDel").textContent=`${persCur} wirklich löschen?`;setTimeout(()=>{persDelArmed=false;$("persDel").textContent="Person löschen"},4000);return}
+  persDelArmed=false;$("persDel").textContent="Person löschen";
+  const n=persCur; delete PERS[n]; persCur=""; persStore(); persFill(); persMsg(`${n} gelöscht. Die Felder bleiben stehen, bis du eine andere Person wählst.`); calc();
+});
 let clearArmed=false;
 $("btnClear").addEventListener("click",()=>{
   if(!clearArmed){clearArmed=true;$("btnClear").textContent="Wirklich alles leeren?";setTimeout(()=>{clearArmed=false;$("btnClear").textContent="Alle Felder leeren"},4000);return}
   clearArmed=false;$("btnClear").textContent="Alle Felder leeren";
   FIELDS.forEach(f=>{if(!["gdb","kasse","kistSatz"].includes(f))$(f).value=""});$("gdb").value="0";$("kasse").value="Durchschnitt aller Kassen";
-  Object.assign(state,SEG);syncSegs();save();calc();
+  Object.assign(state,SEG);syncSegs();persCur="";persStore();persFill();persMsg("Felder geleert. Gespeicherte Personen bleiben erhalten.");save();calc();
 });
-$("btnExample").addEventListener("click",()=>{FIELDS.forEach(f=>$(f).value=EXAMPLE[f]??"");Object.keys(SEG).forEach(k=>state[k]=EXAMPLE[k]);syncSegs();save(true);$("exNote").hidden=false;calc()});
+$("btnExample").addEventListener("click",()=>{persCur="";persStore();persFill();FIELDS.forEach(f=>$(f).value=EXAMPLE[f]??"");Object.keys(SEG).forEach(k=>state[k]=EXAMPLE[k]);syncSegs();save(true);$("exNote").hidden=false;calc()});
 
 /* Offline (nur auf der Webseite) */
 if("serviceWorker" in navigator && location.hostname.endsWith("github.io")){ navigator.serviceWorker.register("sw.js").catch(()=>{}); }
