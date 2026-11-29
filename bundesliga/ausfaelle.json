@@ -1,6 +1,6 @@
 {
  "stand": "2026-11-27",
- "aktualisiert": "2026-11-29T14:44:00+01:00",
+ "aktualisiert": "2026-11-29T16:49:00+01:00",
  "gueltig_ab": "2026-11-27",
  "gueltig_bis": "2026-11-29",
  "spieltag": 11,
@@ -36,7 +36,8 @@
   "https://www.ysscores.com/en/lineup/5881239/SC-Paderborn-07-vs-FC-Schalke-04",
   "https://sports.yahoo.com/soccer/articles/confirmed-lineups-vfb-stuttgart-vs-163400832.html",
   "https://www.ysscores.com/en/lineup/5881240/VfB-Stuttgart-vs-Eintracht-Frankfurt",
-  "https://sports.yahoo.com/soccer/articles/confirmed-lineups-sc-freiburg-vs-132500340.html"
+  "https://sports.yahoo.com/soccer/articles/confirmed-lineups-sc-freiburg-vs-132500340.html",
+  "https://bulinews.com/confirmed-lineups-tsg-hoffenheim-augsburg"
  ],
  "teams": [
   {
@@ -500,8 +501,8 @@
     "hoffenheim"
    ],
    "tore": 16,
-   "angriff": 0.01,
-   "abwehr": 0.13,
+   "angriff": 0.07,
+   "abwehr": 0.14,
    "xg": {
     "xg": 19.4,
     "xga": 16.0,
@@ -552,8 +553,43 @@
      "tore": 0,
      "vorlagen": 0,
      "abzug": 0.01
+    },
+    {
+     "name": "Adam Hložek",
+     "pos": "Sturm",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "marktwert": 15,
+     "tore": 2,
+     "vorlagen": 1,
+     "abzug": 0.04
+    },
+    {
+     "name": "Fisnik Asllani",
+     "pos": "Sturm",
+     "grund": "auf der Bank",
+     "rolle": "Rotationsspieler",
+     "marktwert": 12,
+     "tore": 0,
+     "vorlagen": 1,
+     "abzug": 0.01
+    },
+    {
+     "name": "Wouter Burger",
+     "pos": "DM",
+     "grund": "verletzt (Bauchmuskelzerrung)",
+     "rolle": "Stammspieler",
+     "marktwert": 12,
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.03
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-11-29T16:49:00+01:00",
+    "quelle": "bulinews.com",
+    "gegner": "FC Augsburg"
+   }
   },
   {
    "name": "SV Werder Bremen",
@@ -672,7 +708,7 @@
    ],
    "tore": 23,
    "angriff": 0.03,
-   "abwehr": 0.11,
+   "abwehr": 0.1,
    "xg": {
     "xg": 21.7,
     "xga": 25.0,
@@ -717,7 +753,7 @@
      "rolle": "Ersatz",
      "tore": 0,
      "vorlagen": 0,
-     "abzug": 0.0
+     "abzug": 0
     },
     {
      "name": "Faik Sakar",
@@ -726,9 +762,14 @@
      "rolle": "Ersatz",
      "tore": 0,
      "vorlagen": 0,
-     "abzug": 0.0
+     "abzug": 0
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-11-29T16:49:00+01:00",
+    "quelle": "bulinews.com",
+    "gegner": "TSG Hoffenheim"
+   }
   },
   {
    "name": "1. FSV Mainz 05",
