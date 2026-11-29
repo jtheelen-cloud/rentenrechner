@@ -1,6 +1,6 @@
 {
  "stand": "2026-11-27",
- "aktualisiert": "2026-11-28T17:48:00+01:00",
+ "aktualisiert": "2026-11-29T14:44:00+01:00",
  "gueltig_ab": "2026-11-27",
  "gueltig_bis": "2026-11-29",
  "spieltag": 11,
@@ -35,7 +35,8 @@
   "https://sports.yahoo.com/soccer/articles/confirmed-lineups-werder-bremen-vs-182800171.html",
   "https://www.ysscores.com/en/lineup/5881239/SC-Paderborn-07-vs-FC-Schalke-04",
   "https://sports.yahoo.com/soccer/articles/confirmed-lineups-vfb-stuttgart-vs-163400832.html",
-  "https://www.ysscores.com/en/lineup/5881240/VfB-Stuttgart-vs-Eintracht-Frankfurt"
+  "https://www.ysscores.com/en/lineup/5881240/VfB-Stuttgart-vs-Eintracht-Frankfurt",
+  "https://sports.yahoo.com/soccer/articles/confirmed-lineups-sc-freiburg-vs-132500340.html"
  ],
  "teams": [
   {
@@ -229,8 +230,8 @@
     "leipzig"
    ],
    "tore": 32,
-   "angriff": 0.01,
-   "abwehr": 0.03,
+   "angriff": 0.02,
+   "abwehr": 0.06,
    "xg": {
     "xg": 26.5,
     "xga": 13.3,
@@ -252,7 +253,7 @@
      "rolle": "Ersatz",
      "tore": 0,
      "vorlagen": 0,
-     "abzug": 0.0
+     "abzug": 0
     },
     {
      "name": "Assan Ouédraogo",
@@ -267,18 +268,53 @@
     {
      "name": "Castello Lukeba",
      "pos": "IV",
-     "grund": "fraglich (Knieprellung)",
+     "grund": "verletzt (Knieprellung), nicht im Kader",
      "rolle": "Stammspieler",
-     "abzug": 0.02
+     "abzug": 0.03
     },
     {
      "name": "Samba Konaté",
      "pos": "IV",
-     "grund": "fraglich (Adduktorenprobleme)",
+     "grund": "auf der Bank",
      "rolle": "Rotationsspieler",
      "abzug": 0.01
+    },
+    {
+     "name": "Nicolas Seiwald",
+     "pos": "DM",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "marktwert": 20,
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.01
+    },
+    {
+     "name": "Ridle Baku",
+     "pos": "AV",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "marktwert": 15,
+     "tore": 2,
+     "vorlagen": 0,
+     "abzug": 0.01
+    },
+    {
+     "name": "Christoph Baumgartner",
+     "pos": "OM",
+     "grund": "auf der Bank",
+     "rolle": "Rotationsspieler",
+     "marktwert": 25,
+     "tore": 1,
+     "vorlagen": 0,
+     "abzug": 0.01
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-11-29T14:44:00+01:00",
+    "quelle": "Bulinews/Yahoo Sports (Confirmed lineups), YSscores",
+    "gegner": "SC Freiburg"
+   }
   },
   {
    "name": "VfB Stuttgart",
@@ -416,8 +452,8 @@
     "freiburg"
    ],
    "tore": 21,
-   "angriff": 0.0,
-   "abwehr": 0.0,
+   "angriff": 0,
+   "abwehr": 0.03,
    "xg": {
     "xg": 17.8,
     "xga": 11.0,
@@ -439,9 +475,24 @@
      "rolle": "Ersatz",
      "tore": 0,
      "vorlagen": 0,
-     "abzug": 0.0
+     "abzug": 0
+    },
+    {
+     "name": "Jordy Makengo",
+     "pos": "AV",
+     "grund": "nicht im Kader",
+     "rolle": "Stammspieler",
+     "marktwert": 8,
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.03
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-11-29T14:44:00+01:00",
+    "quelle": "Bulinews/Yahoo Sports (Confirmed lineups), YSscores",
+    "gegner": "RB Leipzig"
+   }
   },
   {
    "name": "TSG Hoffenheim",
