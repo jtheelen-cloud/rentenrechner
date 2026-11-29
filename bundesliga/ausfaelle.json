@@ -1,6 +1,6 @@
 {
  "stand": "2026-11-27",
- "aktualisiert": "2026-11-29T16:49:00+01:00",
+ "aktualisiert": "2026-11-29T18:43:00+01:00",
  "gueltig_ab": "2026-11-27",
  "gueltig_bis": "2026-11-29",
  "spieltag": 11,
@@ -37,7 +37,8 @@
   "https://sports.yahoo.com/soccer/articles/confirmed-lineups-vfb-stuttgart-vs-163400832.html",
   "https://www.ysscores.com/en/lineup/5881240/VfB-Stuttgart-vs-Eintracht-Frankfurt",
   "https://sports.yahoo.com/soccer/articles/confirmed-lineups-sc-freiburg-vs-132500340.html",
-  "https://bulinews.com/confirmed-lineups-tsg-hoffenheim-augsburg"
+  "https://bulinews.com/confirmed-lineups-tsg-hoffenheim-augsburg",
+  "https://www.ysscores.com/en/lineup/5881233/Borussia-Dortmund-vs-Bayer-04-Leverkusen"
  ],
  "teams": [
   {
@@ -174,7 +175,12 @@
      "vorlagen": 0,
      "abzug": 0.0
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-11-29T18:43:00+01:00",
+    "quelle": "ysscores.com / BVBWLD (Startelf + Bank)",
+    "gegner": "Bayer 04 Leverkusen"
+   }
   },
   {
    "name": "Bayer 04 Leverkusen",
@@ -219,11 +225,16 @@
     {
      "name": "Lucas Vázquez",
      "pos": "AV",
-     "grund": "fraglich (Schlag)",
+     "grund": "nicht im Kader (muskuläre Beschwerden)",
      "rolle": "Rotationsspieler",
      "abzug": 0.01
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-11-29T18:43:00+01:00",
+    "quelle": "ysscores.com / BVBWLD (Startelf + Bank)",
+    "gegner": "Borussia Dortmund"
+   }
   },
   {
    "name": "RB Leipzig",
@@ -254,7 +265,7 @@
      "rolle": "Ersatz",
      "tore": 0,
      "vorlagen": 0,
-     "abzug": 0
+     "abzug": 0.0
     },
     {
      "name": "Assan Ouédraogo",
@@ -418,7 +429,7 @@
      "rolle": "Ersatz",
      "tore": 0,
      "vorlagen": 0,
-     "abzug": 0
+     "abzug": 0.0
     },
     {
      "name": "Can Uzun",
@@ -476,7 +487,7 @@
      "rolle": "Ersatz",
      "tore": 0,
      "vorlagen": 0,
-     "abzug": 0
+     "abzug": 0.0
     },
     {
      "name": "Jordy Makengo",
@@ -640,7 +651,7 @@
      "rolle": "Ersatz",
      "tore": 0,
      "vorlagen": 0,
-     "abzug": 0
+     "abzug": 0.0
     },
     {
      "name": "Salim Musah",
@@ -656,7 +667,7 @@
      "pos": "AV",
      "grund": "verletzt (Leistenprobleme)",
      "rolle": "Ersatz",
-     "abzug": 0
+     "abzug": 0.0
     },
     {
      "name": "Felix Agu",
@@ -753,7 +764,7 @@
      "rolle": "Ersatz",
      "tore": 0,
      "vorlagen": 0,
-     "abzug": 0
+     "abzug": 0.0
     },
     {
      "name": "Faik Sakar",
@@ -762,7 +773,7 @@
      "rolle": "Ersatz",
      "tore": 0,
      "vorlagen": 0,
-     "abzug": 0
+     "abzug": 0.0
     }
    ],
    "aufstellung": {
@@ -868,7 +879,7 @@
      "pos": "AV",
      "grund": "verletzt (muskuläre Probleme)",
      "rolle": "Ersatz",
-     "abzug": 0
+     "abzug": 0.0
     },
     {
      "name": "Tim Kleindienst",
