@@ -261,7 +261,17 @@ details.opt>summary:focus-visible{outline:2px solid var(--accent)}
     <div class="f"><label>Kirchensteuer?</label><div class="seg" data-for="kist"></div></div>
     <div class="f"><label for="kistSatz">Kirchensteuersatz</label><select id="kistSatz"><option value="0.09">9 % (u. a. NRW, Hessen)</option><option value="0.08">8 % (Bayern, Baden-Württemberg)</option></select></div>
   </div>
-  <div class="f"><label for="sonst">Weitere steuerpflichtige Einkünfte (€/Jahr)</label><input type="number" inputmode="decimal" id="sonst"><span class="help">z. B. Betriebsrente, Mieteinnahmen</span></div>
+  <div class="f"><label for="sonst">Weitere steuerpflichtige Einkünfte (€/Jahr)</label><input type="number" inputmode="decimal" id="sonst"><span class="help">z. B. Mieteinnahmen. Werks- und Privatrente bitte in Abschnitt 7 eintragen.</span></div>
+</div>
+</details>
+
+<details class="sec">
+<summary><span class="n">7</span>Zusatzrenten<span class="chev">›</span></summary>
+<div class="fields">
+  <div class="row2">
+    <div class="f"><label for="werk">Werksrente / Betriebsrente (€/Monat brutto)</label><input type="number" inputmode="decimal" id="werk" placeholder="z. B. 150"><span class="help">Steht in der jährlichen Mitteilung vom Betrieb oder der Pensionskasse</span></div>
+    <div class="f"><label for="privR">Private Zusatzrente (€/Monat)</label><input type="number" inputmode="decimal" id="privR" placeholder="z. B. 100"><span class="help">Private Rentenversicherung aus eigenem Geld – nicht Riester</span></div>
+  </div>
 </div>
 </details>
 
@@ -325,9 +335,9 @@ const fmtD = d => d ? d.toLocaleDateString("de-DE",{day:"2-digit",month:"2-digit
 /* ---------- Eingaben ---------- */
 const SEG = {weiter:"Ja",alo:"Nein",insolvenz:"Nein",job:"Nein",rvOpt:"Ja",merk:"Nein",kinder:"Ja",verh:"Nein",kist:"Nein"};
 const EXAMPLE = {geb:"1972-05-15",start:"2035-06-01",riDatum:"2026-07-01",anw:"1150",prog:"1680",ep:"",gehalt:"",j35:"32",j45:"",
-  aloAb:"2033-06-01",algMon:"",nettoLohn:"2400",lohn:"800",gdb:"0",kasse:"Durchschnitt aller Kassen",pkv:"",kinderU25:"0",partner:"",kistSatz:"0.09",sonst:"0",
+  aloAb:"2033-06-01",algMon:"",nettoLohn:"2400",lohn:"800",gdb:"0",kasse:"Durchschnitt aller Kassen",pkv:"",kinderU25:"0",partner:"",kistSatz:"0.09",sonst:"0",werk:"",privR:"",
   weiter:"Ja",alo:"Nein",insolvenz:"Nein",job:"Nein",rvOpt:"Ja",merk:"Nein",kinder:"Ja",verh:"Nein",kist:"Nein"};
-const FIELDS = ["geb","start","riDatum","anw","prog","ep","gehalt","j35","j45","aloAb","algMon","nettoLohn","lohn","gdb","kasse","pkv","kinderU25","partner","kistSatz","sonst"];
+const FIELDS = ["geb","start","riDatum","anw","prog","ep","gehalt","j35","j45","aloAb","algMon","nettoLohn","lohn","gdb","kasse","pkv","kinderU25","partner","kistSatz","sonst","werk","privR"];
 const state = {};
 
 function buildSelects(){
@@ -487,7 +497,20 @@ function compute(){
   const kvJahr=(kv+pv+pkvB-pkvZ)*12;
   const gdbP=state.merk==="Ja"?KZ.gdbHBl:(KZ.gdb[String(gdb)]||0);
   const verh=state.verh==="Ja", kist=state.kist==="Ja", kistSatz=parseFloat($("kistSatz").value)||0.09, partner=n("partner"), sonst=n("sonst");
-  const zveOhne=Math.max(0,Math.floor(J-rentenfrei-KZ.wkRente-kvJahr-gdbP-KZ.saPausch+sonst));
+  /* Zusatzrenten: Werksrente (voll steuerpflichtig, KV über Freibetrag, PV voll ab Freigrenze) und Privatrente (Ertragsanteil § 22 EStG, beitragsfrei) */
+  const werk=Math.max(0,n("werk")), privR=Math.max(0,n("privR"));
+  const bavFrei=KZ.bavFreibetrag??197.75;
+  const kvRest=Math.max(0,KZ.sv.bbgKv-kvBasis);
+  let werkKv=0, werkPv=0;
+  if(!priv&&werk>bavFrei){werkKv=Math.round(Math.min(werk-bavFrei,kvRest)*(KZ.kv.allg+zus)*100)/100;werkPv=Math.round(Math.min(werk,kvRest)*pvSatz*100)/100}
+  const alterStart=Math.floor((S-1-mi(geb))/12);
+  const EA=[[59,.23],[61,.22],[62,.21],[63,.20],[64,.19],[66,.18],[67,.17],[68,.16],[70,.15],[71,.14],[73,.13],[74,.12],[75,.11],[76,.10],[77,.09],[79,.08],[80,.07],[999,.06]];
+  const ertrag=EA.find(e=>alterStart<=e[0])[1];
+  const zusBrutto=werk+privR;
+  const zusStpfl=werk*12-(werkKv+werkPv)*12+privR*12*ertrag;
+  const zveBasis=Math.max(0,Math.floor(J-rentenfrei-KZ.wkRente-kvJahr-gdbP-KZ.saPausch+sonst));
+  const stBasis=steuer(zveBasis,partner,verh,kist,kistSatz);
+  const zveOhne=Math.max(0,Math.floor(zveBasis+zusStpfl));
   const stOhne=steuer(zveOhne,partner,verh,kist,kistSatz);
   let stMit=stOhne, zveMit=zveOhne;
   if(lohn>0){
@@ -495,8 +518,9 @@ function compute(){
     zveMit=Math.max(0,Math.floor(zveOhne+lohnStpfl-jobSVsum*12+(lohn-aktiv>0?0:0)));
     stMit=steuer(zveMit,partner,verh,kist,kistSatz);
   }
-  const stRenteMon=stOhne.sum/12, stJobMon=(stMit.sum-stOhne.sum)/12;
+  const stRenteMon=stBasis.sum/12, stZusMon=(stOhne.sum-stBasis.sum)/12, stJobMon=(stMit.sum-stOhne.sum)/12;
   const nettoRente=auszahlung-stRenteMon;
+  const nettoZus=zusBrutto-werkKv-werkPv-stZusMon;
   const nettoJob=lohn>0?lohn-jobSVsum-stJobMon:0;
 
   /* ALG */
@@ -504,7 +528,7 @@ function compute(){
 
   const epGesamt=bruttoBase(S)/KZ.rentenwert;
   return {methode,useEP,useGeh,epJahr,epGesamt,geb,S,R,RA,types,best,earliestAll,bBase,brutto,abz,factor,kv,pv,pkvB,pkvZ,priv,auszahlung,ba,rentenfrei,zveOhne,zveMit,stOhne,stMit,stRenteMon,stJobMon,
-    nettoRente,lohn,jobSV,jobSVsum,aktiv,nettoJob,rentenplus,rvPflicht,rvZahlt,nachRA,alo,A,algMonths,algAuto,algEst,insol,full:n("prog"),verh,gdbP,zus};
+    nettoRente,lohn,jobSV,jobSVsum,aktiv,nettoJob,rentenplus,rvPflicht,rvZahlt,nachRA,alo,A,algMonths,algAuto,algEst,insol,full:n("prog"),verh,gdbP,zus,werk,privR,werkKv,werkPv,ertrag,zusBrutto,stZusMon,nettoZus,bavFrei};
 }
 
 /* ---------- Anzeige ---------- */
@@ -525,8 +549,8 @@ function calc(){
   } else {
     $("vText").innerHTML=`Zum ${fmtD(fromMi(r.S))} gibt es keine Rente.`+(er?` Frühestens ab <b>${fmtD(fromMi(er.earliest))}</b> als ${er.name}.`:" Mit diesen Angaben wird keine Wartezeit erfüllt.");
   }
-  $("nettoLbl").textContent=r.lohn>0?"Nettorente monatlich":"Nettorente monatlich";
-  $("nettoBig").textContent=eur(r.nettoRente);
+  $("nettoLbl").textContent=r.zusBrutto>0?"Netto monatlich (Rente + Zusatzrenten)":"Nettorente monatlich";
+  $("nettoBig").textContent=eur(r.nettoRente+r.nettoZus);
   $("bruttoSide").textContent=eur(r.brutto);
 
   let h="";
@@ -542,14 +566,24 @@ function calc(){
   else{h+=row(`− Krankenversicherung (${pct((KZ.kv.allg+r.zus)/2,2)})`,eur(-r.kv),"minus");h+=row(`− Pflegeversicherung`,eur(-r.pv),"minus")}
   h+=row("Auszahlung der Rentenversicherung",eur(r.auszahlung),"sum");
   h+=row("− Steuern auf die Rente (umgerechnet)",eur(-r.stRenteMon),"minus");
-  h+=row("Nettorente",eur(r.nettoRente),"sum");
+  h+=row(r.zusBrutto>0?"Nettorente (gesetzliche Rente)":"Nettorente",eur(r.nettoRente),"sum");
+  if(r.zusBrutto>0){
+    if(r.werk>0){
+      h+=row("Werksrente brutto",eur(r.werk));
+      if(!r.priv){h+=row(`− Krankenversicherung (${pct(KZ.kv.allg+r.zus,2)} über ${eur(r.bavFrei)} Freibetrag)`,eur(-r.werkKv),"minus");h+=row("− Pflegeversicherung",eur(-r.werkPv),"minus")}
+    }
+    if(r.privR>0) h+=row(`Private Zusatzrente (steuerpflichtig: ${pct(r.ertrag)})`,eur(r.privR));
+    h+=row("− zusätzliche Steuer durch die Zusatzrenten",eur(-r.stZusMon),"minus");
+    h+=row("Netto aus Zusatzrenten",eur(r.nettoZus),"sum");
+    h+=row("Rente + Zusatzrenten netto",eur(r.nettoRente+r.nettoZus),"sum");
+  }
   if(r.lohn>0){
     h+=row("Bruttolohn neben der Rente",eur(r.lohn));
     h+=row("− Sozialabgaben auf den Lohn",eur(-r.jobSVsum),"minus");
     if(r.aktiv>0) h+=row("davon steuerfrei (Aktivrente)",eur(r.aktiv),"note");
     h+=row(r.stJobMon>=0?"− zusätzliche Steuer durch den Lohn":"+ Steuerersparnis durch Abzüge vom Lohn",eur(-r.stJobMon),"minus");
     h+=row("Netto aus dem Lohn",eur(r.nettoJob),"sum");
-    h+=row("Rente + Lohn netto",eur(r.nettoRente+r.nettoJob),"sum");
+    h+=row(r.zusBrutto>0?"Rente + Zusatzrenten + Lohn netto":"Rente + Lohn netto",eur(r.nettoRente+r.nettoZus+r.nettoJob),"sum");
     if(r.rvZahlt) h+=row("Rentenplus je Arbeitsjahr (brutto)","+ "+eur(r.rentenplus),"note");
   }
   if(r.alo&&r.A!==null){
@@ -573,6 +607,8 @@ function calc(){
   if(r.lohn>0&&!r.nachRA) hints.push("Vor der Regelaltersgrenze zahlst du auf den Lohn Pflichtbeiträge zur Rentenversicherung. Dadurch steigt deine Rente jedes Jahr ein wenig.");
   if(r.lohn>0&&r.nachRA) hints.push(`Aktivrente: Bis ${eur(KZ.aktivrente.monat,0)} Lohn im Monat bleiben steuerfrei, weil du nach der Regelaltersgrenze angestellt arbeitest.`);
   if(r.lohn>0&&r.lohn<=603) hints.push("Bei einem Minijob gelten eigene Regeln (Pauschalabgaben, keine Aktivrente). Die Werte hier sind dann nur grob.");
+  if(r.werk>0) hints.push("Werksrente: vereinfacht voll versteuert gerechnet. Je nach Art der Zusage (z. B. Direktzusage) gibt es noch einen kleinen Versorgungsfreibetrag – dann zahlst du etwas weniger Steuer als hier.");
+  if(r.privR>0) hints.push(`Private Zusatzrente: gerechnet, als ob sie zusammen mit der gesetzlichen Rente beginnt (Alter ${Math.floor((r.S-1-mi(r.geb))/12)}). Riester- und Rürup-Renten sind voll bzw. höher steuerpflichtig und gehören nicht in dieses Feld.`);
   $("hint").innerHTML=hints.map(x=>`<div>${x}</div>`).join("");
   $("hint").style.display=hints.length?"":"none";
 
@@ -586,8 +622,8 @@ function calc(){
   });
   tb.innerHTML=t+"</tbody>";
 
-  $("barTitle").textContent=r.lohn>0?"Rente + Lohn netto":"Nettorente pro Monat";
-  $("barVal").textContent=eur(r.lohn>0?r.nettoRente+r.nettoJob:r.nettoRente,0);
+  $("barTitle").textContent=r.lohn>0?(r.zusBrutto>0?"Rente + Zusatz + Lohn netto":"Rente + Lohn netto"):(r.zusBrutto>0?"Rente + Zusatzrenten netto":"Nettorente pro Monat");
+  $("barVal").textContent=eur(r.nettoRente+r.nettoZus+(r.lohn>0?r.nettoJob:0),0);
   $("barSub").textContent=ok?`ab ${fmtD(fromMi(r.S))} · ${r.best.name}`:"kein Anspruch zum Wunschtermin";
 
   $("aloBox").hidden=state.alo!=="Ja"; $("jobBox").hidden=state.job!=="Ja";
