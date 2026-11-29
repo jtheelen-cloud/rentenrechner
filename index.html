@@ -377,8 +377,9 @@ const FIELDS = ["geb","start","riDatum","anw","prog","ep","gehalt","j35","j45","
 const state = {};
 
 function buildSelects(){
-  const g=$("gdb"); g.innerHTML="";
+  const g=$("gdb"); const curG=g.value; g.innerHTML="";
   Object.keys(KZ.gdb).map(Number).sort((a,b)=>a-b).forEach(k=>{const o=document.createElement("option");o.value=k;o.textContent=k===0?"keiner":"GdB "+k;g.appendChild(o)});
+  if(curG&&KZ.gdb[curG]!==undefined) g.value=curG;
   const s=$("kasse"); const cur=s.value; s.innerHTML="";
   const opts=[["Durchschnitt aller Kassen",KZ.kv.zusatzDurchschnitt],["Privat versichert",null],...KZ.kassen];
   opts.forEach(([n,p])=>{const o=document.createElement("option");o.value=n;o.textContent=p==null?n:`${n} (${pct(p,2)})`;s.appendChild(o)});
