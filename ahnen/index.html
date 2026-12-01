@@ -384,7 +384,7 @@ function drawTree(recenter){document.querySelectorAll("#bMode button").forEach(b
       pa.forEach((pid,k)=>{if(pid&&P(pid)){const r=anc(pid,g+1,x0+w);cs.push(r.cx);w+=r.w}
         else if(g===0||any||g<2){const sw=g>=1?SX*.72:SX;const cx=x0+w+sw/2;node(null,cx,y-RH,{add:k?"mutter":"vater",child:id,small:g>=1});cs.push(cx);w+=sw}});
       if(cs.length){const py=y-RH,my=py+BH/2+(RH-BH)/2;lines.push(cs.map(c=>`M${c} ${py+(nodes.find(n=>n.x===c&&n.y===py&&!n.id)?17:BH/2)}V${my}`).join("")+`M${Math.min(...cs)} ${my}H${Math.max(...cs)}`);
-        const m=f&&f.a&&f.b?yr(f.heirat):null;if(f&&f.a&&f.b)lines.push({t:(f.ende?"⚮":"⚭")+(m?" "+m:""),x:(cs[0]+cs[cs.length-1])/2,y:my-6})}}
+        const m=f&&f.a&&f.b?yr(f.heirat):null;if(f&&f.a&&f.b)lines.push({t:(f.ende?"⚮":"⚭"),x:(cs[0]+cs[cs.length-1])/2,y:my-6})}}
     let cx;if(cs.length){cx=(Math.min(...cs)+Math.max(...cs))/2}else{w=SX;cx=x0+SX/2}
     if(w<SX){const sh=(SX-w)/2;w=SX}
     if(cs.length){const my=y-RH+BH/2+(RH-BH)/2;lines.push(`M${cx} ${my}V${y-BH/2}`)}
@@ -397,7 +397,7 @@ function drawTree(recenter){document.querySelectorAll("#bMode button").forEach(b
   if(sib.length){const my=yF-BH/2-(RH-BH)/2;sib.forEach((s,i)=>{const x=cx0-(i+1)*SX;node(s,x,yF,{dim:true});lines.push(`M${x} ${yF-BH/2}V${my}H${cx0}`)})}
   // Partner rechts, Kinder unten
   const sf=spouseFams(F);let px=cx0;const kids=[];
-  sf.forEach((f,i)=>{const o=partnerIn(f,F);let x=cx0;if(o&&P(o)){const prev=px;px+=SX;x=px;node(o,x,yF,{partner:true});lines.push(`M${prev+BW/2} ${yF}H${x-BW/2}`);const m=yr(f.heirat);lines.push({t:(f.ende?"⚮":"⚭")+(m?" "+m:""),x:(prev+x)/2,y:yF-8})}
+  sf.forEach((f,i)=>{const o=partnerIn(f,F);let x=cx0;if(o&&P(o)){const prev=px;px+=SX;x=px;node(o,x,yF,{partner:true});lines.push(`M${prev+BW/2} ${yF}H${x-BW/2}`);lines.push({t:(f.ende?"⚮":"⚭"),x:(prev+x)/2,y:yF-8})}
     f.kinder.filter(P).forEach(k=>kids.push({k,from:(cx0+x)/2}))});
   if(kids.length){const yK=yF+RH+6,mid=(cx0+px)/2,n=kids.length;
     kids.forEach((o,j)=>{const x=mid+(j-(n-1)/2)*SX;node(o.k,x,yK,{kid:true});const my=yK-BH/2-(RH-BH)/2+3;lines.push(`M${o.from} ${yF+(o.from===cx0?BH/2:0)}V${my}H${x}V${yK-BH/2}`)})}
