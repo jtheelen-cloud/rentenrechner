@@ -397,7 +397,7 @@ function drawTree(recenter){document.querySelectorAll("#bMode button").forEach(b
   if(sib.length){const my=yF-BH/2-(RH-BH)/2;sib.forEach((s,i)=>{const x=cx0-(i+1)*SX;node(s,x,yF,{dim:true});lines.push(`M${x} ${yF-BH/2}V${my}H${cx0}`)})}
   // Partner rechts, Kinder unten
   const sf=spouseFams(F);let px=cx0;const kids=[];
-  sf.forEach((f,i)=>{const o=partnerIn(f,F);let x=cx0;if(o&&P(o)){px+=SX;x=px;node(o,x,yF,{partner:true});lines.push(`M${cx0+BW/2} ${yF}H${x-BW/2}`);const m=yr(f.heirat);lines.push({t:(f.ende?"⚮":"⚭")+(m?" "+m:""),x:(cx0+x)/2+(i?0:0),y:yF-8})}
+  sf.forEach((f,i)=>{const o=partnerIn(f,F);let x=cx0;if(o&&P(o)){const prev=px;px+=SX;x=px;node(o,x,yF,{partner:true});lines.push(`M${prev+BW/2} ${yF}H${x-BW/2}`);const m=yr(f.heirat);lines.push({t:(f.ende?"⚮":"⚭")+(m?" "+m:""),x:(prev+x)/2,y:yF-8})}
     f.kinder.filter(P).forEach(k=>kids.push({k,from:(cx0+x)/2}))});
   if(kids.length){const yK=yF+RH+6,mid=(cx0+px)/2,n=kids.length;
     kids.forEach((o,j)=>{const x=mid+(j-(n-1)/2)*SX;node(o.k,x,yK,{kid:true});const my=yK-BH/2-(RH-BH)/2+3;lines.push(`M${o.from} ${yF+(o.from===cx0?BH/2:0)}V${my}H${x}V${yK-BH/2}`)})}
