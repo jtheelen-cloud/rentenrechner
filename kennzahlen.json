@@ -1,5 +1,5 @@
 {
- "stand": "November 2026",
+ "stand": "Dezember 2026",
  "steuerjahr": 2026,
  "est": {
   "gfb": 12348,
@@ -402,10 +402,6 @@
    0.043
   ],
   [
-   "IKK Brandenburg und Berlin",
-   0.0435
-  ],
-  [
    "IKK classic",
    0.0385
   ],
@@ -463,7 +459,7 @@
   ],
   [
    "SKD BKK",
-   0.0298
+   0.0365
   ],
   [
    "Techniker Krankenkasse (TK)",

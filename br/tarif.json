@@ -1,12 +1,12 @@
 {
- "stand": "November 2026",
+ "stand": "Dezember 2026",
  "bereich": "Nordwestdeutsche Eisen- und Stahlindustrie (IG Metall)",
  "aktuell": [
   {
    "t": "Laufende Tarifrunde 2026/27",
-   "x": "Die Tarifkommission fordert 5 % mehr Lohn und Gehalt für 12 Monate sowie höhere Ausbildungsvergütungen. Erste Verhandlung: 18. Dezember 2026. Die Friedenspflicht endet zum Jahreswechsel.",
-   "q": "IG Metall Niedersachsen und Sachsen-Anhalt",
-   "u": "https://nieder-sachsen-anhalt.igmetall.de/Tarif/stahlindustrie"
+   "x": "Die IG Metall fordert 5 % mehr Lohn und Gehalt für 12 Monate. Die Ausbildungsvergütungen sollen auf das Niveau der Metall- und Elektroindustrie steigen (je nach Ausbildungsjahr bis zu 150 € mehr). Außerdem sollen die Tarifverträge zur Beschäftigungssicherung und zu Werkverträgen verlängert werden. Der Arbeitgeberverband Stahl lehnt die Forderung ab. Erste Verhandlung: 18. Dezember 2026, zweite Verhandlung: 12. Januar 2027. Die Friedenspflicht endet in der Nacht zum 1. Januar 2027 – Warnstreiks sind erst danach möglich.",
+   "q": "IG Metall",
+   "u": "https://www.igmetall.de/tarif/tarifrunden/eisen-und-stahl/stahl-tarifrunde-2026"
   }
  ],
  "abschluesse": [
@@ -261,17 +261,17 @@
   "u": "https://www.dgb.de/service/ratgeber/mindestausbildungsverguetung/"
  },
  "wirtschaft": {
-  "stand": "November 2026",
+  "stand": "Dezember 2026",
   "quelle": "Statistisches Bundesamt (Destatis)",
   "inflation": {
-   "monat": "Oktober 2026",
-   "rate": "2,8",
-   "vormonat": "-0,2",
-   "kern": "2,1",
-   "energie": "12,2",
-   "nahrung": "0,4",
+   "monat": "November 2026",
+   "rate": "2,6",
+   "vormonat": "-0,5",
+   "kern": "2,2",
+   "energie": "9,6",
+   "nahrung": "0,8",
    "vorlaeufig": true,
-   "u": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_382_611.html"
+   "u": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html"
   },
   "jahre": [
    [
@@ -289,11 +289,11 @@
   ],
   "jahre_u": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/01/PD26_019_611.html",
   "reallohn": {
-   "zeitraum": "2. Quartal 2026",
-   "real": "1,5",
-   "nominal": "4,1",
-   "preise": "2,5",
-   "u": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/08/PD26_308_62321.html"
+   "zeitraum": "3. Quartal 2026",
+   "real": "1,3",
+   "nominal": "4,3",
+   "preise": "2,9",
+   "u": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_411_62321.html"
   },
   "reallohn_jahr": {
    "jahr": "2025",
@@ -316,7 +316,8 @@
    "2026-07": 125.6,
    "2026-08": 125.8,
    "2026-09": 126.6,
-   "2026-10": 126.4
+   "2026-10": 126.5,
+   "2026-11": 125.9
   },
   "vpi_u": "https://www-genesis.destatis.de/datenbank/online/statistic/61111/table/61111-0002",
   "kaufkraft": {
