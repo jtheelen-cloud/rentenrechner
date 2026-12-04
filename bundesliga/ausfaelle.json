@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-04",
- "aktualisiert": "2026-12-04T06:56:00+01:00",
+ "aktualisiert": "2026-12-04T19:37:00+01:00",
  "gueltig_ab": "2026-12-04",
  "gueltig_bis": "2026-12-06",
  "spieltag": 12,
@@ -21,7 +21,8 @@
   "https://www.bundesliga.com/en/bundesliga/player/derry-scherhant",
   "https://www.t-online.de/sport/live-ticker/fussball/europa-league/sdc_fm-62494/zagreb-leverkusen-europa-league-im-liveticker.html",
   "https://www.t-online.de/sport/live-ticker/fussball/europa-league/sdc_fm-62496/hoffenheim-sturm-graz-europa-league-im-liveticker.html",
-  "https://www.t-online.de/sport/live-ticker/fussball/uefa-conference-league/sdc_fm-62623/freiburg-twente-uefa-conference-league-im-liveticker.html"
+  "https://www.t-online.de/sport/live-ticker/fussball/uefa-conference-league/sdc_fm-62623/freiburg-twente-uefa-conference-league-im-liveticker.html",
+  "https://sports.yahoo.com/soccer/articles/confirmed-lineups-fc-bayern-vs-183100032.html"
  ],
  "teams": [
   {
@@ -30,8 +31,8 @@
     "bayern"
    ],
    "tore": 30,
-   "angriff": 0.39,
-   "abwehr": 0.18,
+   "angriff": 0.4,
+   "abwehr": 0.23,
    "xg": {
     "xg": 29.2,
     "xga": 10.6,
@@ -87,12 +88,12 @@
     {
      "name": "Dayot Upamecano",
      "pos": "IV",
-     "grund": "fraglich (Knieprobleme nach Pokalspiel)",
+     "grund": "nicht im Kader (Knieprobleme)",
      "rolle": "Topspieler",
      "marktwert": 75,
      "tore": 3,
      "vorlagen": 0,
-     "abzug": 0.05
+     "abzug": 0.1
     },
     {
      "name": "Konrad Laimer",
@@ -117,7 +118,7 @@
      "grund": "verletzt (Schädelprellung)",
      "rolle": "Ersatz",
      "marktwert": 15,
-     "abzug": 0.0
+     "abzug": 0
     },
     {
      "name": "Alphonso Davies",
@@ -133,8 +134,23 @@
      "grund": "verletzt (Muskelfaserriss)",
      "rolle": "Rotationsspieler",
      "abzug": 0.01
+    },
+    {
+     "name": "Luis Díaz",
+     "pos": "Flügel",
+     "grund": "auf der Bank",
+     "rolle": "Topspieler",
+     "marktwert": 70,
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.05
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-12-04T19:37:00+01:00",
+    "quelle": "Bulinews/Yahoo Sports (Confirmed Lineups), fcbinside.de",
+    "gegner": "SC Paderborn 07"
+   }
   },
   {
    "name": "Borussia Dortmund",
@@ -1158,7 +1174,12 @@
      "vorlagen": 0,
      "abzug": 0.0
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-12-04T19:37:00+01:00",
+    "quelle": "Bulinews/Yahoo Sports (Confirmed Lineups)",
+    "gegner": "FC Bayern München"
+   }
   },
   {
    "name": "SV Elversberg",
