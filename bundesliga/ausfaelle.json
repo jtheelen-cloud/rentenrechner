@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-04",
- "aktualisiert": "2026-12-04T19:37:00+01:00",
+ "aktualisiert": "2026-12-05T13:57:00+01:00",
  "gueltig_ab": "2026-12-04",
  "gueltig_bis": "2026-12-06",
  "spieltag": 12,
@@ -22,7 +22,8 @@
   "https://www.t-online.de/sport/live-ticker/fussball/europa-league/sdc_fm-62494/zagreb-leverkusen-europa-league-im-liveticker.html",
   "https://www.t-online.de/sport/live-ticker/fussball/europa-league/sdc_fm-62496/hoffenheim-sturm-graz-europa-league-im-liveticker.html",
   "https://www.t-online.de/sport/live-ticker/fussball/uefa-conference-league/sdc_fm-62623/freiburg-twente-uefa-conference-league-im-liveticker.html",
-  "https://sports.yahoo.com/soccer/articles/confirmed-lineups-fc-bayern-vs-183100032.html"
+  "https://sports.yahoo.com/soccer/articles/confirmed-lineups-fc-bayern-vs-183100032.html",
+  "https://www.zdfheute.de/sport/fussball-dfb-pokal-achtelfinale-medina-sperre-leipzig-leverkusen-100.html"
  ],
  "teams": [
   {
@@ -237,7 +238,7 @@
    ],
    "tore": 26,
    "angriff": 0.02,
-   "abwehr": 0.03,
+   "abwehr": 0.06,
    "xg": {
     "xg": 23.9,
     "xga": 16.5,
@@ -274,7 +275,7 @@
      "rolle": "Ersatz",
      "tore": 0,
      "vorlagen": 0,
-     "abzug": 0.0
+     "abzug": 0
     },
     {
      "name": "Kennet Eichhorn",
@@ -291,6 +292,15 @@
      "grund": "verletzt (muskuläre Beschwerden)",
      "rolle": "Rotationsspieler",
      "abzug": 0.01
+    },
+    {
+     "name": "Facundo Medina",
+     "pos": "IV",
+     "grund": "gesperrt (Tätlichkeit im DFB-Pokal, 3 Bundesliga-Spiele)",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.03
     }
    ]
   },
