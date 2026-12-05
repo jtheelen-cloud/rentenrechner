@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-04",
- "aktualisiert": "2026-12-05T14:43:00+01:00",
+ "aktualisiert": "2026-12-05T17:45:00+01:00",
  "gueltig_ab": "2026-12-04",
  "gueltig_bis": "2026-12-06",
  "spieltag": 12,
@@ -26,7 +26,8 @@
   "https://www.zdfheute.de/sport/fussball-dfb-pokal-achtelfinale-medina-sperre-leipzig-leverkusen-100.html",
   "https://bulinews.com/confirmed-lineups-leipzig-mainz-05-1",
   "https://bulinews.com/confirmed-lineups-augsburg-1-koln-1",
-  "https://www.ysscores.com/en/lineup/5881248/RB-Leipzig-vs-1.FSV-Mainz-05"
+  "https://www.ysscores.com/en/lineup/5881248/RB-Leipzig-vs-1.FSV-Mainz-05",
+  "https://www.echo24.de/sport/fussball/werder-bremen-live-ticker-eintracht-frankfurt-liveticker-bundesliga-topspiel-heute-samstag-tore-zr-94621860.html"
  ],
  "teams": [
   {
@@ -461,8 +462,8 @@
     "frankfurt"
    ],
    "tore": 18,
-   "angriff": 0.02,
-   "abwehr": 0.0,
+   "angriff": 0.03,
+   "abwehr": 0.02,
    "xg": {
     "xg": 18.8,
     "xga": 23.2,
@@ -480,16 +481,16 @@
     {
      "name": "Ritsu Dōan",
      "pos": "Flügel",
-     "grund": "fraglich (Sprunggelenk)",
+     "grund": "verletzt (Sprunggelenk)",
      "rolle": "Stammspieler",
      "tore": 0,
      "vorlagen": 1,
-     "abzug": 0.01
+     "abzug": 0.03
     },
     {
      "name": "Oscar Højlund",
      "pos": "ZM",
-     "grund": "fraglich (Knieverletzung)",
+     "grund": "verletzt (Knieverletzung)",
      "rolle": "Rotationsspieler",
      "tore": 0,
      "vorlagen": 0,
@@ -502,9 +503,23 @@
      "rolle": "Ersatz",
      "tore": 0,
      "vorlagen": 0,
-     "abzug": 0.0
+     "abzug": 0
+    },
+    {
+     "name": "Nnamdi Collins",
+     "pos": "AV",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.01
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-12-05T17:45:00+01:00",
+    "quelle": "echo24/DeichStube Liveticker",
+    "gegner": "SV Werder Bremen"
+   }
   },
   {
    "name": "SC Freiburg",
@@ -642,8 +657,8 @@
     "bremen"
    ],
    "tore": 24,
-   "angriff": 0.16,
-   "abwehr": 0.01,
+   "angriff": 0.12,
+   "abwehr": 0.04,
    "xg": {
     "xg": 18.7,
     "xga": 17.8,
@@ -652,13 +667,22 @@
    "extra": [],
    "spieler": [
     {
+     "name": "Arthur",
+     "pos": "AV",
+     "grund": "verletzt (muskuläre Probleme)",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.03
+    },
+    {
      "name": "Marco Grüll",
      "pos": "Flügel",
-     "grund": "verletzt (Wadenverletzung)",
+     "grund": "auf der Bank",
      "rolle": "Leistungsträger",
      "tore": 2,
      "vorlagen": 6,
-     "abzug": 0.1
+     "abzug": 0.05
     },
     {
      "name": "Justin Njinmah",
@@ -681,7 +705,7 @@
     {
      "name": "Skelly Alvero",
      "pos": "DM",
-     "grund": "verletzt (Wadenverletzung)",
+     "grund": "auf der Bank",
      "rolle": "Rotationsspieler",
      "tore": 0,
      "vorlagen": 0,
@@ -710,24 +734,38 @@
      "rolle": "Ersatz",
      "tore": 0,
      "vorlagen": 0,
-     "abzug": 0.0
+     "abzug": 0
     },
     {
      "name": "Moussa N'Diaye",
      "pos": "AV",
      "grund": "verletzt (Leistenverletzung)",
      "rolle": "Ersatz",
-     "abzug": 0.0
+     "abzug": 0
     },
     {
      "name": "Niklas Stark",
      "pos": "IV",
-     "grund": "fraglich (krank)",
+     "grund": "krank",
      "rolle": "Ersatz",
      "marktwert": 1.8,
-     "abzug": 0.0
+     "abzug": 0
+    },
+    {
+     "name": "Paul Erevbenagie",
+     "pos": "Sturm",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.01
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-12-05T17:45:00+01:00",
+    "quelle": "echo24/DeichStube Liveticker",
+    "gegner": "Eintracht Frankfurt"
+   }
   },
   {
    "name": "FC Augsburg",
