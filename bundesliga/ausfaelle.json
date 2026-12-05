@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-04",
- "aktualisiert": "2026-12-05T13:57:00+01:00",
+ "aktualisiert": "2026-12-05T14:43:00+01:00",
  "gueltig_ab": "2026-12-04",
  "gueltig_bis": "2026-12-06",
  "spieltag": 12,
@@ -23,7 +23,10 @@
   "https://www.t-online.de/sport/live-ticker/fussball/europa-league/sdc_fm-62496/hoffenheim-sturm-graz-europa-league-im-liveticker.html",
   "https://www.t-online.de/sport/live-ticker/fussball/uefa-conference-league/sdc_fm-62623/freiburg-twente-uefa-conference-league-im-liveticker.html",
   "https://sports.yahoo.com/soccer/articles/confirmed-lineups-fc-bayern-vs-183100032.html",
-  "https://www.zdfheute.de/sport/fussball-dfb-pokal-achtelfinale-medina-sperre-leipzig-leverkusen-100.html"
+  "https://www.zdfheute.de/sport/fussball-dfb-pokal-achtelfinale-medina-sperre-leipzig-leverkusen-100.html",
+  "https://bulinews.com/confirmed-lineups-leipzig-mainz-05-1",
+  "https://bulinews.com/confirmed-lineups-augsburg-1-koln-1",
+  "https://www.ysscores.com/en/lineup/5881248/RB-Leipzig-vs-1.FSV-Mainz-05"
  ],
  "teams": [
   {
@@ -343,16 +346,21 @@
      "rolle": "Ersatz",
      "tore": 0,
      "vorlagen": 0,
-     "abzug": 0.0
+     "abzug": 0
     },
     {
      "name": "Leopold Zingerle",
      "pos": "Tor",
      "grund": "nicht im Kader",
      "rolle": "Ersatz",
-     "abzug": 0.0
+     "abzug": 0
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-12-05T14:43:00+01:00",
+    "quelle": "Bulinews (Confirmed Lineups), ysscores",
+    "gegner": "1. FSV Mainz 05"
+   }
   },
   {
    "name": "VfB Stuttgart",
@@ -780,9 +788,14 @@
      "rolle": "Ersatz",
      "tore": 0,
      "vorlagen": 0,
-     "abzug": 0.0
+     "abzug": 0
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-12-05T14:43:00+01:00",
+    "quelle": "Bulinews (Confirmed Lineups)",
+    "gegner": "1. FC Köln"
+   }
   },
   {
    "name": "1. FSV Mainz 05",
@@ -790,8 +803,8 @@
     "mainz"
    ],
    "tore": 21,
-   "angriff": 0.01,
-   "abwehr": 0.07,
+   "angriff": 0.0,
+   "abwehr": 0.04,
    "xg": {
     "xg": 19.8,
     "xga": 20.2,
@@ -811,21 +824,11 @@
     {
      "name": "Phillipp Mwene",
      "pos": "AV",
-     "grund": "verletzt (Sprunggelenk)",
+     "grund": "auf der Bank",
      "rolle": "Stammspieler",
      "tore": 1,
      "vorlagen": 1,
-     "abzug": 0.03
-    },
-    {
-     "name": "Kaishu Sano",
-     "pos": "DM",
-     "grund": "fraglich (angeschlagen)",
-     "rolle": "Leistungsträger",
-     "marktwert": 40,
-     "tore": 0,
-     "vorlagen": 2,
-     "abzug": 0.03
+     "abzug": 0.01
     },
     {
      "name": "Dominik Kohr",
@@ -843,9 +846,14 @@
      "rolle": "Ersatz",
      "tore": 0,
      "vorlagen": 0,
-     "abzug": 0.0
+     "abzug": 0
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-12-05T14:43:00+01:00",
+    "quelle": "Bulinews (Confirmed Lineups), ysscores",
+    "gegner": "RB Leipzig"
+   }
   },
   {
    "name": "Borussia Mönchengladbach",
@@ -1002,7 +1010,7 @@
    ],
    "tore": 16,
    "angriff": 0.11,
-   "abwehr": 0.1,
+   "abwehr": 0.07,
    "xg": {
     "xg": 17.9,
     "xga": 17.6,
@@ -1036,13 +1044,6 @@
      "abzug": 0.06
     },
     {
-     "name": "Marvin Schwäbe",
-     "pos": "Tor",
-     "grund": "fraglich (Rückenprobleme)",
-     "rolle": "Leistungsträger",
-     "abzug": 0.03
-    },
-    {
      "name": "Tom Krauß",
      "pos": "ZM",
      "grund": "fraglich (angeschlagen)",
@@ -1074,16 +1075,21 @@
      "pos": "IV",
      "grund": "verletzt (Muskelverletzung)",
      "rolle": "Ersatz",
-     "abzug": 0.0
+     "abzug": 0
     },
     {
      "name": "Timo Hübers",
      "pos": "IV",
      "grund": "verletzt (Knieverletzung)",
      "rolle": "Ersatz",
-     "abzug": 0.0
+     "abzug": 0
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-12-05T14:43:00+01:00",
+    "quelle": "Bulinews (Confirmed Lineups)",
+    "gegner": "FC Augsburg"
+   }
   },
   {
    "name": "FC Schalke 04",
