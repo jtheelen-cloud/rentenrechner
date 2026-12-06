@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-04",
- "aktualisiert": "2026-12-06T14:43:00+01:00",
+ "aktualisiert": "2026-12-06T16:43:00+01:00",
  "gueltig_ab": "2026-12-04",
  "gueltig_bis": "2026-12-06",
  "spieltag": 12,
@@ -31,7 +31,9 @@
   "https://schalketotal.de/2026/12/06/reaktion-gefordert-so-startet-schalke-04-im-derby/",
   "https://footy.de/2026/12/06/mission-derbysieg-so-startet-der-bvb-auf-schalke",
   "https://sports.yahoo.com/soccer/articles/revierderby-back-schalke-04-borussia-132300073.html",
-  "https://www.kicker.de/schalke-gegen-dortmund-2026-bundesliga-5226915/aufstellung"
+  "https://www.kicker.de/schalke-gegen-dortmund-2026-bundesliga-5226915/aufstellung",
+  "https://www.ysscores.com/en/lineup/5881246/SV-07-Elversberg-vs-VfB-Stuttgart",
+  "https://www.spox.com/fussball/news/Elversberg-vs-VfB%20Stuttgart-heute-live-sehen-wer-zeigt-uebertraegt-das-spiel-im-tv-und-livestream/blt45ae132392de6983"
  ],
  "teams": [
   {
@@ -396,8 +398,8 @@
     "stuttgart"
    ],
    "tore": 17,
-   "angriff": 0.01,
-   "abwehr": 0.1,
+   "angriff": 0.03,
+   "abwehr": 0.16,
    "xg": {
     "xg": 21.8,
     "xga": 21.3,
@@ -424,17 +426,17 @@
     {
      "name": "Finn Jeltsch",
      "pos": "IV",
-     "grund": "fraglich (muskuläre Probleme)",
+     "grund": "verletzt (muskuläre Probleme)",
      "rolle": "Leistungsträger",
      "marktwert": 35,
      "tore": 0,
      "vorlagen": 1,
-     "abzug": 0.03
+     "abzug": 0.06
     },
     {
      "name": "Leo Sauer",
      "pos": "Flügel",
-     "grund": "fraglich (Muskelverletzung)",
+     "grund": "auf der Bank",
      "rolle": "Rotationsspieler",
      "marktwert": 15,
      "tore": 0,
@@ -454,7 +456,7 @@
     {
      "name": "Dan-Axel Zagadou",
      "pos": "IV",
-     "grund": "nicht im Kader",
+     "grund": "auf der Bank",
      "rolle": "Ersatz",
      "abzug": 0.0
     },
@@ -480,8 +482,40 @@
      "grund": "nicht im Kader",
      "rolle": "Ersatz",
      "abzug": 0.0
+    },
+    {
+     "name": "Maximilian Mittelstädt",
+     "pos": "AV",
+     "grund": "verletzt (muskuläre Probleme)",
+     "rolle": "Stammspieler",
+     "tore": 2,
+     "vorlagen": 1,
+     "abzug": 0.03
+    },
+    {
+     "name": "Nikolas Nartey",
+     "pos": "ZM",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.01
+    },
+    {
+     "name": "Deniz Undav",
+     "pos": "Sturm",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 2,
+     "abzug": 0.01
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-12-06T16:43:00+01:00",
+    "quelle": "ysscores/YallaShoot Lineups, spox.com (Aufstellungen 16:30)",
+    "gegner": "SV Elversberg"
+   }
   },
   {
    "name": "Eintracht Frankfurt",
@@ -1291,8 +1325,8 @@
     "elversberg"
    ],
    "tore": 17,
-   "angriff": 0.01,
-   "abwehr": 0.01,
+   "angriff": 0.11,
+   "abwehr": 0.03,
    "xg": {
     "xg": 17.6,
     "xga": 23.2,
@@ -1303,14 +1337,14 @@
     {
      "name": "Nicholas Mickelson",
      "pos": "AV",
-     "grund": "verletzt (Knieverletzung)",
+     "grund": "auf der Bank",
      "rolle": "Rotationsspieler",
      "abzug": 0.01
     },
     {
      "name": "Noah Darvich",
      "pos": "OM",
-     "grund": "fraglich (Muskelverletzung)",
+     "grund": "auf der Bank",
      "rolle": "Rotationsspieler",
      "tore": 0,
      "vorlagen": 1,
@@ -1322,8 +1356,40 @@
      "grund": "verletzt (Sprunggelenk)",
      "rolle": "Ersatz",
      "abzug": 0.0
+    },
+    {
+     "name": "Jan Gyamerah",
+     "pos": "AV",
+     "grund": "nicht im Kader",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.03
+    },
+    {
+     "name": "Maurice Krattenmacher",
+     "pos": "Flügel",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 4,
+     "vorlagen": 1,
+     "abzug": 0.07
+    },
+    {
+     "name": "David Mokwa",
+     "pos": "Sturm",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 2,
+     "vorlagen": 1,
+     "abzug": 0.04
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-12-06T16:43:00+01:00",
+    "quelle": "ysscores/YallaShoot Lineups, spox.com (Aufstellungen 16:30)",
+    "gegner": "VfB Stuttgart"
+   }
   },
   {
    "name": "Hamburger SV",
