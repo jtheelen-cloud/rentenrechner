@@ -117,17 +117,20 @@ details.nf ol{margin:8px 0 0;padding-left:20px;font-size:14px}
 
 <!-- APPS -->
 <section id="t-apps" class="tab" hidden>
-  <h2>Apps im Internet <span style="text-transform:none;letter-spacing:0">(für Kollegen, mit Code)</span></h2>
+  <h2>Öffentlich im Internet <span style="text-transform:none;letter-spacing:0">(für Kollegen, mit Code)</span></h2>
   <div class="grid" id="appCards"></div>
   <p class="mu" style="margin:8px 0 0">Teilen schickt den Link mit kurzer Anleitung. Der QR-Code ist zum Abscannen direkt von deinem Handy.</p>
-  <h2>Für Familie und Freunde</h2>
+  <h2>Nur für uns <span style="text-transform:none;letter-spacing:0">(seit 8.12.2026 nicht mehr öffentlich – laufen über das Dashboard auf dem NAS)</span></h2>
   <div class="grid">
-  </div>
-  <h2>Nur für mich</h2>
-  <div class="grid">
-    <a class="card link" href="https://claude.ai/artifact/FBXaUUBdyKyTCcDXZSoRKY" target="_blank" rel="noopener"><span class="ic">📈</span><b>Sparplan &amp; Ruhestand</b><span class="s">Trade-Republic-Depot bis 65 · Werte alle paar Monate eintragen</span></a>
+    <a class="card link" href="../br/"><span class="ic">📘</span><b>BR-Nachschlagen</b><span class="s">Gesetze offline, Tarif Eisen und Stahl · nur noch für uns</span></a>
+    <a class="card link" href="../wetter/"><span class="ic">⛅</span><b>Wetterkarte</b><span class="s">Europa inkl. Kanaren · eigener Standort braucht ggf. HTTPS</span></a>
+    <a class="card link" href="../ahnen/"><span class="ic">🌳</span><b>Ahnenspur</b><span class="s">Stammbaum · Daten bleiben im Browser</span></a>
     <a class="card link" href="../lohn/"><span class="ic">📊</span><b>Vergütungsmodell</b><span class="s">Positionsfaktor + Erfahrung + Betriebstreue · durchspielen</span></a>
     <a class="card link" href="../bundesliga/"><span class="ic">⚽</span><b>Bundesliga-Prognose</b><span class="s">Spieltag, Tabelle, Tipp je Spiel · Trefferquote</span></a>
+  </div>
+  <h2>Nur für mich <span style="text-transform:none;letter-spacing:0">(Claude-App)</span></h2>
+  <div class="grid">
+    <a class="card link" href="https://claude.ai/artifact/FBXaUUBdyKyTCcDXZSoRKY" target="_blank" rel="noopener"><span class="ic">📈</span><b>Sparplan &amp; Ruhestand</b><span class="s">Trade-Republic-Depot bis 65 · Werte alle paar Monate eintragen</span></a>
   </div>
   <h2>Apps auf dem NAS <span style="text-transform:none;letter-spacing:0">(unterwegs Tailscale an)</span></h2>
   <div class="grid">
@@ -233,7 +236,7 @@ const BASE="https://jtheelen-cloud.github.io/rentenrechner/";
    was die Apps im Browser speichern, zusätzlich auf dem NAS ab – PC und Handy sehen denselben Stand.
    Im Internet (GitHub Pages) bleibt alles wie bisher nur im Browser des Geräts. */
 const NAS=!!window.NASSYNC;
-const appUrl=a=>(NAS&&a.id==="wetter"?BASE:"../")+a.path;   /* Wetter braucht https (Standort) und bleibt im Internet */
+const appUrl=a=>"../"+a.path;   /* Rentenrechner öffnet lokal über das Dashboard */
 function syncInfo(){const el=document.getElementById("syncInfo");if(!el||!NAS)return;const st=NASSYNC.status();el.hidden=false;
   el.textContent=st.ok?"✓ Daten liegen auf dem NAS und gelten für PC und Handy · zuletzt abgeglichen "+new Date(st.zeit).toLocaleTimeString("de-DE",{hour:"2-digit",minute:"2-digit"})
     :"⚠ NAS gerade nicht erreichbar – Änderungen werden nachgetragen, sobald es wieder geht."}
@@ -248,10 +251,7 @@ if(NAS){window.addEventListener("nas-status",syncInfo);
 
 /* Apps: Schlüssel und Geheimnisse wie in den Apps selbst */
 const APPS=[
- {id:"rentenrechner",stat:"rr",name:"Rentenrechner",icon:"💶",path:"",secret:"626f2bcb894cb11343fa07977990cf73"},
- {id:"br",stat:"br",name:"BR-Nachschlagen",icon:"📘",path:"br/",secret:"f79494342ca27ba833673da8f60b12cd"},
- {id:"wetter",stat:"wetter",name:"Wetter",icon:"⛅",path:"wetter/",secret:"7ad4bf26f3a3036759e67fdf56bcdf9a"},
- {id:"ahnen",stat:"ahnen",name:"Ahnenspur",icon:"🌳",path:"ahnen/",secret:"f79494342ca27ba833673da8f60b12cd"}];
+ {id:"rentenrechner",stat:"rr",name:"Rentenrechner",icon:"💶",path:"",secret:"626f2bcb894cb11343fa07977990cf73"}];
 const APP=Object.fromEntries(APPS.map(a=>[a.id,a]));
 const ALPH="ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
 const fmt8=x=>x.slice(0,4)+"-"+x.slice(4,8);
