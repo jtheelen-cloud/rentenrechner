@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-11",
- "aktualisiert": "2026-12-11T06:51:36+01:00",
+ "aktualisiert": "2026-12-11T19:43:00+01:00",
  "gueltig_ab": "2026-12-11",
  "gueltig_bis": "2026-12-13",
  "spieltag": 13,
@@ -14,7 +14,8 @@
   "https://www.sportschau.de/live-und-ergebnisse/fussball/uefa-champions-league/se125038/2026-2027/gm6/spiele-und-ergebnisse",
   "https://ran.joyn.de/sports/fussball/europa-league/europa-league2627-mit-bayer-leverkusen-und-hoffenheim-heute-live-wann-spielen-die-deutschen-klubs-178257",
   "https://www.uefa.com/uefaconferenceleague/clubs/59880--freiburg/matches/",
-  "https://www.uefa.com/uefaeuropaleague/match/85056--leverkusen-vs-besiktas/matchinfo"
+  "https://www.uefa.com/uefaeuropaleague/match/85056--leverkusen-vs-besiktas/matchinfo",
+  "https://www.fussballnationalmannschaft.net/fussball-heute-liveticker-hsv-schalke-bundesliga-123352919.html"
  ],
  "teams": [
   {
@@ -915,8 +916,8 @@
     "schalke"
    ],
    "tore": 6,
-   "angriff": 0.03,
-   "abwehr": 0.06,
+   "angriff": 0.05,
+   "abwehr": 0.08,
    "xg": {
     "xg": 13.9,
     "xga": 27.4,
@@ -988,8 +989,31 @@
      "tore": 0,
      "vorlagen": 0,
      "abzug": 0.01
+    },
+    {
+     "name": "Adil Aouchiche",
+     "pos": "OM",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.02
+    },
+    {
+     "name": "Adrian Gantenbein",
+     "pos": "AV",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.02
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-12-11T19:43:00+01:00",
+    "quelle": "fussballnationalmannschaft.net Liveticker (offizielle Aufstellungen 19:31) / nurdieraute.de",
+    "gegner": "Hamburger SV"
+   }
   },
   {
    "name": "SC Paderborn 07",
@@ -1077,8 +1101,8 @@
     "hamburg"
    ],
    "tore": 12,
-   "angriff": 0.13,
-   "abwehr": 0.12,
+   "angriff": 0.14,
+   "abwehr": 0.13,
    "xg": {
     "xg": 15.1,
     "xga": 20.4,
@@ -1135,8 +1159,22 @@
      "tore": 0,
      "vorlagen": 0,
      "abzug": 0.01
+    },
+    {
+     "name": "Patson Daka",
+     "pos": "Sturm",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.02
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-12-11T19:43:00+01:00",
+    "quelle": "fussballnationalmannschaft.net Liveticker (offizielle Aufstellungen 19:31) / nurdieraute.de",
+    "gegner": "FC Schalke 04"
+   }
   }
  ]
 }
