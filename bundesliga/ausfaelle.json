@@ -1,39 +1,20 @@
 {
- "stand": "2026-12-04",
- "aktualisiert": "2026-12-06T16:43:00+01:00",
- "gueltig_ab": "2026-12-04",
- "gueltig_bis": "2026-12-06",
- "spieltag": 12,
- "xg_quelle": "statz.ai (Bundesliga xG-Tabelle 2026/2027, Stand 29.11.2026 nach dem 11. Spieltag)",
+ "stand": "2026-12-11",
+ "aktualisiert": "2026-12-11T06:51:36+01:00",
+ "gueltig_ab": "2026-12-11",
+ "gueltig_bis": "2026-12-13",
+ "spieltag": 13,
+ "xg_quelle": "statz.ai (Bundesliga xG-Tabelle 2026/2027, Stand 06.12.2026 nach dem 12. Spieltag)",
  "quellen": [
-  "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/12",
-  "https://www.bundesliga.com/de/bundesliga/news/voraussichtliche-aufstellungen-12-spieltag-ausfalle-verletzungen-sperren-40258",
-  "https://www.buli-tipphilfe.de/1-bundesliga-verletzte",
+  "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/13",
+  "https://www.bundesliga.com/de/bundesliga/news/voraussichtliche-aufstellungen-13-spieltag-ausfalle-verletzungen-sperren-40358",
+  "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707",
   "https://statz.ai/competitions/bundesliga/xg",
-  "https://www.buli-tipphilfe.de/spielplan-dfb-pokal/runde-3",
-  "https://www.bundesliga.com/de/bundesliga/news/dfb-pokal-achtelfinale-dienstag-1-dezember-spielberichte-40240",
-  "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-bayern-muenchen-kimmich-rote-karte-laimer-op-100.html",
-  "https://www.zdfheute.de/sport/fussball-bundesliga/fussball-bundesliga-fc-bayern-muenchen-kimmich-drei-spiele-gesperrt-100.html",
-  "https://www.dfb.de/news/ein-spiel-sperre-fuer-hoffenheims-rots/",
-  "https://www.dfb.de/news/vier-spiele-sperre-fuer-hoffenheims-kabak",
-  "https://www.ligainsider.de/kaishu-sano_36958/krankenakte/",
-  "https://www.bundesliga.com/en/bundesliga/player/joshua-kimmich/stats",
-  "https://www.bundesliga.com/en/bundesliga/player/derry-scherhant",
-  "https://www.t-online.de/sport/live-ticker/fussball/europa-league/sdc_fm-62494/zagreb-leverkusen-europa-league-im-liveticker.html",
-  "https://www.t-online.de/sport/live-ticker/fussball/europa-league/sdc_fm-62496/hoffenheim-sturm-graz-europa-league-im-liveticker.html",
-  "https://www.t-online.de/sport/live-ticker/fussball/uefa-conference-league/sdc_fm-62623/freiburg-twente-uefa-conference-league-im-liveticker.html",
-  "https://sports.yahoo.com/soccer/articles/confirmed-lineups-fc-bayern-vs-183100032.html",
-  "https://www.zdfheute.de/sport/fussball-dfb-pokal-achtelfinale-medina-sperre-leipzig-leverkusen-100.html",
-  "https://bulinews.com/confirmed-lineups-leipzig-mainz-05-1",
-  "https://bulinews.com/confirmed-lineups-augsburg-1-koln-1",
-  "https://www.ysscores.com/en/lineup/5881248/RB-Leipzig-vs-1.FSV-Mainz-05",
-  "https://www.echo24.de/sport/fussball/werder-bremen-live-ticker-eintracht-frankfurt-liveticker-bundesliga-topspiel-heute-samstag-tore-zr-94621860.html",
-  "https://schalketotal.de/2026/12/06/reaktion-gefordert-so-startet-schalke-04-im-derby/",
-  "https://footy.de/2026/12/06/mission-derbysieg-so-startet-der-bvb-auf-schalke",
-  "https://sports.yahoo.com/soccer/articles/revierderby-back-schalke-04-borussia-132300073.html",
-  "https://www.kicker.de/schalke-gegen-dortmund-2026-bundesliga-5226915/aufstellung",
-  "https://www.ysscores.com/en/lineup/5881246/SV-07-Elversberg-vs-VfB-Stuttgart",
-  "https://www.spox.com/fussball/news/Elversberg-vs-VfB%20Stuttgart-heute-live-sehen-wer-zeigt-uebertraegt-das-spiel-im-tv-und-livestream/blt45ae132392de6983"
+  "https://www.ligainsider.de/bundesliga/torschuetzenliste/",
+  "https://www.sportschau.de/live-und-ergebnisse/fussball/uefa-champions-league/se125038/2026-2027/gm6/spiele-und-ergebnisse",
+  "https://ran.joyn.de/sports/fussball/europa-league/europa-league2627-mit-bayer-leverkusen-und-hoffenheim-heute-live-wann-spielen-die-deutschen-klubs-178257",
+  "https://www.uefa.com/uefaconferenceleague/clubs/59880--freiburg/matches/",
+  "https://www.uefa.com/uefaeuropaleague/match/85056--leverkusen-vs-besiktas/matchinfo"
  ],
  "teams": [
   {
@@ -41,20 +22,20 @@
    "keys": [
     "bayern"
    ],
-   "tore": 30,
-   "angriff": 0.4,
-   "abwehr": 0.23,
+   "tore": 31,
+   "angriff": 0.36,
+   "abwehr": 0.12,
    "xg": {
-    "xg": 29.2,
-    "xga": 10.6,
-    "spiele": 11
+    "xg": 34.8,
+    "xga": 12.9,
+    "spiele": 12
    },
    "extra": [
     {
-     "datum": "2026-12-01",
-     "wettbewerb": "DFB-Pokal",
+     "datum": "2026-12-08",
+     "wettbewerb": "Champions League",
      "auswaerts": false,
-     "gegner": "Hertha BSC"
+     "gegner": "Slavia Prag"
     }
    ],
    "spieler": [
@@ -65,13 +46,13 @@
      "rolle": "Topspieler",
      "marktwert": 60,
      "tore": 4,
-     "vorlagen": 8,
-     "abzug": 0.13
+     "vorlagen": 7,
+     "abzug": 0.12
     },
     {
      "name": "Jamal Musiala",
      "pos": "OM",
-     "grund": "verletzt (erneuter Muskelfaserriss)",
+     "grund": "verletzt (Muskelfaserriss)",
      "rolle": "Topspieler",
      "marktwert": 80,
      "tore": 1,
@@ -84,6 +65,8 @@
      "grund": "verletzt (Syndesmosebandriss)",
      "rolle": "Topspieler",
      "marktwert": 55,
+     "tore": 2,
+     "vorlagen": 2,
      "abzug": 0.1
     },
     {
@@ -95,16 +78,6 @@
      "tore": 1,
      "vorlagen": 3,
      "abzug": 0.07
-    },
-    {
-     "name": "Dayot Upamecano",
-     "pos": "IV",
-     "grund": "nicht im Kader (Knieprobleme)",
-     "rolle": "Topspieler",
-     "marktwert": 75,
-     "tore": 3,
-     "vorlagen": 0,
-     "abzug": 0.1
     },
     {
      "name": "Konrad Laimer",
@@ -119,72 +92,41 @@
     {
      "name": "Manuel Neuer",
      "pos": "Tor",
-     "grund": "verletzt (Teilsehnenriss im rechten Fuß)",
+     "grund": "verletzt (Teilsehnenriss im Fuß)",
      "rolle": "Leistungsträger",
      "abzug": 0.06
-    },
-    {
-     "name": "Jonas Urbig",
-     "pos": "Tor",
-     "grund": "verletzt (Schädelprellung)",
-     "rolle": "Ersatz",
-     "marktwert": 15,
-     "abzug": 0
-    },
-    {
-     "name": "Alphonso Davies",
-     "pos": "AV",
-     "grund": "verletzt (Muskelfaserriss im Oberschenkel)",
-     "rolle": "Rotationsspieler",
-     "marktwert": 45,
-     "abzug": 0.01
-    },
-    {
-     "name": "Serge Gnabry",
-     "pos": "Flügel",
-     "grund": "verletzt (Muskelfaserriss)",
-     "rolle": "Rotationsspieler",
-     "abzug": 0.01
-    },
-    {
-     "name": "Luis Díaz",
-     "pos": "Flügel",
-     "grund": "auf der Bank",
-     "rolle": "Topspieler",
-     "marktwert": 70,
-     "tore": 0,
-     "vorlagen": 0,
-     "abzug": 0.05
     }
-   ],
-   "aufstellung": {
-    "zeit": "2026-12-04T19:37:00+01:00",
-    "quelle": "Bulinews/Yahoo Sports (Confirmed Lineups), fcbinside.de",
-    "gegner": "SC Paderborn 07"
-   }
+   ]
   },
   {
    "name": "Borussia Dortmund",
    "keys": [
     "dortmund"
    ],
-   "tore": 18,
+   "tore": 19,
    "angriff": 0.06,
-   "abwehr": 0.05,
+   "abwehr": 0.12,
    "xg": {
-    "xg": 17.2,
-    "xga": 14.4,
-    "spiele": 11
+    "xg": 18.6,
+    "xga": 16.1,
+    "spiele": 12
    },
    "extra": [
     {
-     "datum": "2026-12-02",
-     "wettbewerb": "DFB-Pokal",
-     "auswaerts": true,
-     "gegner": "Eintracht Frankfurt"
+     "datum": "2026-12-09",
+     "wettbewerb": "Champions League",
+     "auswaerts": false,
+     "gegner": "Inter Mailand"
     }
    ],
    "spieler": [
+    {
+     "name": "Gregor Kobel",
+     "pos": "Tor",
+     "grund": "verletzt (Knieverletzung, bis Jahresende)",
+     "rolle": "Leistungsträger",
+     "abzug": 0.06
+    },
     {
      "name": "Emre Can",
      "pos": "DM",
@@ -201,7 +143,7 @@
      "rolle": "Ersatz",
      "tore": 0,
      "vorlagen": 0,
-     "abzug": 0
+     "abzug": 0.0
     },
     {
      "name": "Justin Lerma",
@@ -215,7 +157,7 @@
     {
      "name": "Samuele Inácio",
      "pos": "Sturm",
-     "grund": "verletzt (Meniskusverletzung)",
+     "grund": "verletzt (Knieverletzung)",
      "rolle": "Rotationsspieler",
      "tore": 0,
      "vorlagen": 0,
@@ -231,9 +173,23 @@
      "abzug": 0.04
     },
     {
+     "name": "Luca Reggiani",
+     "pos": "AV",
+     "grund": "verletzt (Fußverletzung)",
+     "rolle": "Rotationsspieler",
+     "abzug": 0.01
+    },
+    {
+     "name": "Waldemar Anton",
+     "pos": "IV",
+     "grund": "fraglich (krank)",
+     "rolle": "Leistungsträger",
+     "abzug": 0.03
+    },
+    {
      "name": "Marcel Sabitzer",
      "pos": "ZM",
-     "grund": "auf der Bank",
+     "grund": "fraglich (angeschlagen)",
      "rolle": "Stammspieler",
      "tore": 0,
      "vorlagen": 1,
@@ -242,53 +198,33 @@
     {
      "name": "Daniel Svensson",
      "pos": "AV",
-     "grund": "auf der Bank",
+     "grund": "fraglich (Hüftprobleme)",
      "rolle": "Stammspieler",
      "tore": 0,
      "vorlagen": 0,
      "abzug": 0.01
-    },
-    {
-     "name": "Julian Ryerson",
-     "pos": "AV",
-     "grund": "nicht im Kader",
-     "rolle": "Stammspieler",
-     "tore": 0,
-     "vorlagen": 0,
-     "abzug": 0.03
     }
-   ],
-   "aufstellung": {
-    "zeit": "2026-12-06T14:43:00+01:00",
-    "quelle": "SchalkeTOTAL, footy.de/BVBWLD, OneFootball/Yahoo Sports; Bank lt. kicker-Kader",
-    "gegner": "FC Schalke 04"
-   }
+   ]
   },
   {
    "name": "Bayer 04 Leverkusen",
    "keys": [
     "leverkusen"
    ],
-   "tore": 26,
+   "tore": 29,
    "angriff": 0.02,
-   "abwehr": 0.06,
+   "abwehr": 0.04,
    "xg": {
-    "xg": 23.9,
-    "xga": 16.5,
-    "spiele": 11
+    "xg": 27.6,
+    "xga": 17.5,
+    "spiele": 12
    },
    "extra": [
     {
-     "datum": "2026-11-26",
+     "datum": "2026-12-10",
      "wettbewerb": "Europa League",
-     "auswaerts": true,
-     "gegner": "Dinamo Zagreb"
-    },
-    {
-     "datum": "2026-12-02",
-     "wettbewerb": "DFB-Pokal",
      "auswaerts": false,
-     "gegner": "RB Leipzig"
+     "gegner": "Beşiktaş Istanbul"
     }
    ],
    "spieler": [
@@ -302,31 +238,6 @@
      "abzug": 0.03
     },
     {
-     "name": "Martin Terrier",
-     "pos": "Flügel",
-     "grund": "verletzt (Muskelverletzung)",
-     "rolle": "Ersatz",
-     "tore": 0,
-     "vorlagen": 0,
-     "abzug": 0
-    },
-    {
-     "name": "Kennet Eichhorn",
-     "pos": "DM",
-     "grund": "krank",
-     "rolle": "Ersatz",
-     "tore": 0,
-     "vorlagen": 0,
-     "abzug": 0.0
-    },
-    {
-     "name": "Lucas Vázquez",
-     "pos": "AV",
-     "grund": "verletzt (muskuläre Beschwerden)",
-     "rolle": "Rotationsspieler",
-     "abzug": 0.01
-    },
-    {
      "name": "Facundo Medina",
      "pos": "IV",
      "grund": "gesperrt (Tätlichkeit im DFB-Pokal, 3 Bundesliga-Spiele)",
@@ -334,6 +245,31 @@
      "tore": 0,
      "vorlagen": 0,
      "abzug": 0.03
+    },
+    {
+     "name": "Martin Terrier",
+     "pos": "Flügel",
+     "grund": "verletzt (Muskelverletzung)",
+     "rolle": "Ersatz",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.0
+    },
+    {
+     "name": "Kennet Eichhorn",
+     "pos": "DM",
+     "grund": "verletzt (Trainingsrückstand)",
+     "rolle": "Ersatz",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.0
+    },
+    {
+     "name": "Victor Boniface",
+     "pos": "Sturm",
+     "grund": "fraglich (krank)",
+     "rolle": "Rotationsspieler",
+     "abzug": 0.01
     }
    ]
   },
@@ -342,23 +278,32 @@
    "keys": [
     "leipzig"
    ],
-   "tore": 34,
-   "angriff": 0.01,
-   "abwehr": 0.01,
+   "tore": 35,
+   "angriff": 0.02,
+   "abwehr": 0.03,
    "xg": {
-    "xg": 28.8,
-    "xga": 15.5,
-    "spiele": 11
+    "xg": 29.0,
+    "xga": 18.0,
+    "spiele": 12
    },
    "extra": [
     {
-     "datum": "2026-12-02",
-     "wettbewerb": "DFB-Pokal",
+     "datum": "2026-12-08",
+     "wettbewerb": "Champions League",
      "auswaerts": true,
-     "gegner": "Bayer 04 Leverkusen"
+     "gegner": "Manchester United"
     }
    ],
    "spieler": [
+    {
+     "name": "Nicolas Seiwald",
+     "pos": "DM",
+     "grund": "verletzt (Wadenverletzung)",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.03
+    },
     {
      "name": "Assan Ouédraogo",
      "pos": "ZM",
@@ -376,41 +321,36 @@
      "rolle": "Ersatz",
      "tore": 0,
      "vorlagen": 0,
-     "abzug": 0
+     "abzug": 0.0
     },
     {
-     "name": "Leopold Zingerle",
-     "pos": "Tor",
-     "grund": "nicht im Kader",
-     "rolle": "Ersatz",
-     "abzug": 0
+     "name": "Maxime Estève",
+     "pos": "IV",
+     "grund": "fraglich (Kopfverletzung)",
+     "rolle": "Rotationsspieler",
+     "abzug": 0.01
     }
-   ],
-   "aufstellung": {
-    "zeit": "2026-12-05T14:43:00+01:00",
-    "quelle": "Bulinews (Confirmed Lineups), ysscores",
-    "gegner": "1. FSV Mainz 05"
-   }
+   ]
   },
   {
    "name": "VfB Stuttgart",
    "keys": [
     "stuttgart"
    ],
-   "tore": 17,
-   "angriff": 0.03,
-   "abwehr": 0.16,
+   "tore": 19,
+   "angriff": 0.01,
+   "abwehr": 0.08,
    "xg": {
-    "xg": 21.8,
-    "xga": 21.3,
-    "spiele": 11
+    "xg": 23.7,
+    "xga": 25.3,
+    "spiele": 12
    },
    "extra": [
     {
-     "datum": "2026-12-01",
-     "wettbewerb": "DFB-Pokal",
+     "datum": "2026-12-09",
+     "wettbewerb": "Champions League",
      "auswaerts": false,
-     "gegner": "Dynamo Dresden"
+     "gegner": "OSC Lille"
     }
    ],
    "spieler": [
@@ -424,24 +364,13 @@
      "abzug": 0.06
     },
     {
-     "name": "Finn Jeltsch",
-     "pos": "IV",
-     "grund": "verletzt (muskuläre Probleme)",
-     "rolle": "Leistungsträger",
-     "marktwert": 35,
-     "tore": 0,
-     "vorlagen": 1,
-     "abzug": 0.06
-    },
-    {
-     "name": "Leo Sauer",
+     "name": "Justin Diehl",
      "pos": "Flügel",
-     "grund": "auf der Bank",
-     "rolle": "Rotationsspieler",
-     "marktwert": 15,
+     "grund": "verletzt (Oberschenkel)",
+     "rolle": "Ersatz",
      "tore": 0,
      "vorlagen": 0,
-     "abzug": 0.01
+     "abzug": 0.0
     },
     {
      "name": "Yanik Spalt",
@@ -454,104 +383,42 @@
      "abzug": 0.01
     },
     {
-     "name": "Dan-Axel Zagadou",
-     "pos": "IV",
-     "grund": "auf der Bank",
-     "rolle": "Ersatz",
-     "abzug": 0.0
-    },
-    {
-     "name": "Justin Diehl",
-     "pos": "Flügel",
-     "grund": "nicht im Kader",
-     "rolle": "Ersatz",
-     "tore": 0,
-     "vorlagen": 0,
-     "abzug": 0.0
-    },
-    {
-     "name": "Leonidas Stergiou",
-     "pos": "IV",
-     "grund": "nicht im Kader",
-     "rolle": "Ersatz",
-     "abzug": 0.0
-    },
-    {
-     "name": "Stefan Drljača",
-     "pos": "Tor",
-     "grund": "nicht im Kader",
-     "rolle": "Ersatz",
-     "abzug": 0.0
-    },
-    {
      "name": "Maximilian Mittelstädt",
      "pos": "AV",
-     "grund": "verletzt (muskuläre Probleme)",
+     "grund": "fraglich (muskuläre Probleme)",
      "rolle": "Stammspieler",
      "tore": 2,
      "vorlagen": 1,
-     "abzug": 0.03
-    },
-    {
-     "name": "Nikolas Nartey",
-     "pos": "ZM",
-     "grund": "auf der Bank",
-     "rolle": "Stammspieler",
-     "tore": 0,
-     "vorlagen": 0,
-     "abzug": 0.01
-    },
-    {
-     "name": "Deniz Undav",
-     "pos": "Sturm",
-     "grund": "auf der Bank",
-     "rolle": "Stammspieler",
-     "tore": 0,
-     "vorlagen": 2,
      "abzug": 0.01
     }
-   ],
-   "aufstellung": {
-    "zeit": "2026-12-06T16:43:00+01:00",
-    "quelle": "ysscores/YallaShoot Lineups, spox.com (Aufstellungen 16:30)",
-    "gegner": "SV Elversberg"
-   }
+   ]
   },
   {
    "name": "Eintracht Frankfurt",
    "keys": [
     "frankfurt"
    ],
-   "tore": 18,
-   "angriff": 0.03,
-   "abwehr": 0.02,
+   "tore": 20,
+   "angriff": 0.01,
+   "abwehr": 0.07,
    "xg": {
-    "xg": 18.8,
-    "xga": 23.2,
-    "spiele": 11
+    "xg": 19.9,
+    "xga": 21.7,
+    "spiele": 12
    },
-   "extra": [
-    {
-     "datum": "2026-12-02",
-     "wettbewerb": "DFB-Pokal",
-     "auswaerts": false,
-     "gegner": "Borussia Dortmund"
-    }
-   ],
+   "extra": [],
    "spieler": [
     {
-     "name": "Ritsu Dōan",
-     "pos": "Flügel",
-     "grund": "verletzt (Sprunggelenk)",
-     "rolle": "Stammspieler",
-     "tore": 0,
-     "vorlagen": 1,
-     "abzug": 0.03
+     "name": "Robin Koch",
+     "pos": "IV",
+     "grund": "verletzt (Oberschenkel)",
+     "rolle": "Leistungsträger",
+     "abzug": 0.06
     },
     {
      "name": "Oscar Højlund",
      "pos": "ZM",
-     "grund": "verletzt (Knieverletzung)",
+     "grund": "verletzt (Sprunggelenk)",
      "rolle": "Rotationsspieler",
      "tore": 0,
      "vorlagen": 0,
@@ -560,65 +427,45 @@
     {
      "name": "Jessic Ngankam",
      "pos": "Sturm",
-     "grund": "verletzt (Leistenverletzung)",
+     "grund": "fraglich (Adduktoren)",
      "rolle": "Ersatz",
      "tore": 0,
      "vorlagen": 0,
-     "abzug": 0
-    },
-    {
-     "name": "Nnamdi Collins",
-     "pos": "AV",
-     "grund": "auf der Bank",
-     "rolle": "Stammspieler",
-     "tore": 0,
-     "vorlagen": 0,
-     "abzug": 0.01
+     "abzug": 0.0
     }
-   ],
-   "aufstellung": {
-    "zeit": "2026-12-05T17:45:00+01:00",
-    "quelle": "echo24/DeichStube Liveticker",
-    "gegner": "SV Werder Bremen"
-   }
+   ]
   },
   {
    "name": "SC Freiburg",
    "keys": [
     "freiburg"
    ],
-   "tore": 23,
-   "angriff": 0.05,
+   "tore": 24,
+   "angriff": 0.09,
    "abwehr": 0.0,
    "xg": {
-    "xg": 20.0,
-    "xga": 13.2,
-    "spiele": 11
+    "xg": 19.8,
+    "xga": 13.5,
+    "spiele": 12
    },
    "extra": [
     {
-     "datum": "2026-11-26",
+     "datum": "2026-12-10",
      "wettbewerb": "Conference League",
      "auswaerts": false,
-     "gegner": "FC Twente"
-    },
-    {
-     "datum": "2026-12-02",
-     "wettbewerb": "DFB-Pokal",
-     "auswaerts": true,
-     "gegner": "1. FC Kaiserslautern"
+     "gegner": "Panathinaikos Athen"
     }
    ],
    "spieler": [
     {
      "name": "Derry Scherhant",
      "pos": "Flügel",
-     "grund": "fraglich (Zehenverletzung)",
+     "grund": "verletzt (Zehenverletzung)",
      "rolle": "Stammspieler",
      "marktwert": 20,
      "tore": 2,
      "vorlagen": 5,
-     "abzug": 0.05
+     "abzug": 0.09
     },
     {
      "name": "Florent Muslija",
@@ -636,20 +483,20 @@
    "keys": [
     "hoffenheim"
    ],
-   "tore": 16,
-   "angriff": 0.02,
-   "abwehr": 0.17,
+   "tore": 17,
+   "angriff": 0.03,
+   "abwehr": 0.12,
    "xg": {
-    "xg": 20.2,
-    "xga": 18.0,
-    "spiele": 11
+    "xg": 21.1,
+    "xga": 18.9,
+    "spiele": 12
    },
    "extra": [
     {
-     "datum": "2026-11-26",
+     "datum": "2026-12-10",
      "wettbewerb": "Europa League",
-     "auswaerts": false,
-     "gegner": "Sturm Graz"
+     "auswaerts": true,
+     "gegner": "RSC Anderlecht"
     }
    ],
    "spieler": [
@@ -658,16 +505,6 @@
      "pos": "IV",
      "grund": "gesperrt (Rote Karte, 4 Spiele)",
      "rolle": "Stammspieler",
-     "abzug": 0.03
-    },
-    {
-     "name": "Mats Rots",
-     "pos": "AV",
-     "grund": "gesperrt (Rote Karte, 1 Spiel)",
-     "rolle": "Stammspieler",
-     "marktwert": 11.9,
-     "tore": 0,
-     "vorlagen": 0,
      "abzug": 0.03
     },
     {
@@ -685,20 +522,10 @@
      "abzug": 0.03
     },
     {
-     "name": "Robin Hranáč",
-     "pos": "IV",
-     "grund": "verletzt (Knie-OP)",
+     "name": "Bernardo",
+     "pos": "AV",
+     "grund": "verletzt (Muskelverletzung)",
      "rolle": "Stammspieler",
-     "abzug": 0.03
-    },
-    {
-     "name": "Wouter Burger",
-     "pos": "DM",
-     "grund": "verletzt (Bauchmuskelzerrung)",
-     "rolle": "Stammspieler",
-     "marktwert": 12,
-     "tore": 0,
-     "vorlagen": 0,
      "abzug": 0.03
     },
     {
@@ -709,6 +536,15 @@
      "tore": 0,
      "vorlagen": 0,
      "abzug": 0.01
+    },
+    {
+     "name": "Andrej Kramarić",
+     "pos": "Sturm",
+     "grund": "fraglich (Prellung)",
+     "rolle": "Leistungsträger",
+     "tore": 1,
+     "vorlagen": 2,
+     "abzug": 0.03
     }
    ]
   },
@@ -717,66 +553,37 @@
    "keys": [
     "bremen"
    ],
-   "tore": 24,
-   "angriff": 0.12,
-   "abwehr": 0.04,
+   "tore": 25,
+   "angriff": 0.03,
+   "abwehr": 0.02,
    "xg": {
-    "xg": 18.7,
-    "xga": 17.8,
-    "spiele": 11
+    "xg": 17.5,
+    "xga": 19.2,
+    "spiele": 12
    },
    "extra": [],
    "spieler": [
     {
-     "name": "Arthur",
+     "name": "Mitchell Weiser",
      "pos": "AV",
-     "grund": "verletzt (muskuläre Probleme)",
-     "rolle": "Stammspieler",
-     "tore": 0,
-     "vorlagen": 0,
-     "abzug": 0.03
-    },
-    {
-     "name": "Marco Grüll",
-     "pos": "Flügel",
-     "grund": "auf der Bank",
-     "rolle": "Leistungsträger",
-     "tore": 2,
-     "vorlagen": 6,
-     "abzug": 0.05
-    },
-    {
-     "name": "Justin Njinmah",
-     "pos": "Flügel",
      "grund": "verletzt (Muskelverletzung)",
      "rolle": "Rotationsspieler",
-     "tore": 2,
-     "vorlagen": 0,
-     "abzug": 0.04
-    },
-    {
-     "name": "Salim Musah",
-     "pos": "Flügel",
-     "grund": "verletzt (Muskelverletzung)",
-     "rolle": "Rotationsspieler",
-     "tore": 0,
-     "vorlagen": 0,
-     "abzug": 0.01
-    },
-    {
-     "name": "Skelly Alvero",
-     "pos": "DM",
-     "grund": "auf der Bank",
-     "rolle": "Rotationsspieler",
-     "tore": 0,
-     "vorlagen": 0,
      "abzug": 0.01
     },
     {
      "name": "Felix Agu",
      "pos": "AV",
-     "grund": "verletzt (Wadenverletzung)",
+     "grund": "verletzt (Muskelverletzung)",
      "rolle": "Rotationsspieler",
+     "abzug": 0.01
+    },
+    {
+     "name": "Salim Musah",
+     "pos": "Flügel",
+     "grund": "verletzt (Oberschenkel)",
+     "rolle": "Rotationsspieler",
+     "tore": 0,
+     "vorlagen": 0,
      "abzug": 0.01
     },
     {
@@ -795,144 +602,109 @@
      "rolle": "Ersatz",
      "tore": 0,
      "vorlagen": 0,
-     "abzug": 0
+     "abzug": 0.0
     },
     {
      "name": "Moussa N'Diaye",
      "pos": "AV",
      "grund": "verletzt (Leistenverletzung)",
      "rolle": "Ersatz",
-     "abzug": 0
+     "abzug": 0.0
+    },
+    {
+     "name": "Justin Njinmah",
+     "pos": "Flügel",
+     "grund": "fraglich (Muskelverletzung)",
+     "rolle": "Rotationsspieler",
+     "tore": 2,
+     "vorlagen": 0,
+     "abzug": 0.02
     },
     {
      "name": "Niklas Stark",
      "pos": "IV",
-     "grund": "krank",
+     "grund": "fraglich (krank)",
      "rolle": "Ersatz",
      "marktwert": 1.8,
-     "abzug": 0
-    },
-    {
-     "name": "Paul Erevbenagie",
-     "pos": "Sturm",
-     "grund": "auf der Bank",
-     "rolle": "Stammspieler",
-     "tore": 0,
-     "vorlagen": 0,
-     "abzug": 0.01
+     "abzug": 0.0
     }
-   ],
-   "aufstellung": {
-    "zeit": "2026-12-05T17:45:00+01:00",
-    "quelle": "echo24/DeichStube Liveticker",
-    "gegner": "Eintracht Frankfurt"
-   }
+   ]
   },
   {
    "name": "FC Augsburg",
    "keys": [
     "augsburg"
    ],
-   "tore": 27,
-   "angriff": 0.03,
-   "abwehr": 0.1,
+   "tore": 29,
+   "angriff": 0.08,
+   "abwehr": 0.03,
    "xg": {
-    "xg": 23.8,
-    "xga": 25.8,
-    "spiele": 11
+    "xg": 24.3,
+    "xga": 24.2,
+    "spiele": 12
    },
-   "extra": [
-    {
-     "datum": "2026-12-02",
-     "wettbewerb": "DFB-Pokal",
-     "auswaerts": true,
-     "gegner": "VfL Bochum"
-    }
-   ],
+   "extra": [],
    "spieler": [
     {
-     "name": "Noahkai Banks",
-     "pos": "IV",
-     "grund": "verletzt (Außenband im Knie)",
-     "rolle": "Stammspieler",
-     "abzug": 0.03
+     "name": "Michael Gregoritsch",
+     "pos": "Sturm",
+     "grund": "fraglich (Nackenprobleme)",
+     "rolle": "Leistungsträger",
+     "tore": 7,
+     "vorlagen": 0,
+     "abzug": 0.06
     },
     {
-     "name": "Chrislain Matsima",
-     "pos": "IV",
-     "grund": "verletzt (Adduktoren/Leiste)",
+     "name": "Alexis Claude-Maurice",
+     "pos": "OM",
+     "grund": "fraglich (muskuläre Probleme)",
      "rolle": "Stammspieler",
-     "abzug": 0.03
+     "abzug": 0.01
     },
     {
      "name": "Jeffrey Gouweleeuw",
      "pos": "IV",
-     "grund": "verletzt (Oberschenkel)",
+     "grund": "fraglich (muskuläre Probleme)",
      "rolle": "Stammspieler",
-     "abzug": 0.03
+     "abzug": 0.01
     },
     {
-     "name": "Han-Noah Massengo",
-     "pos": "DM",
-     "grund": "verletzt (Muskelverletzung)",
+     "name": "Chrislain Matsima",
+     "pos": "IV",
+     "grund": "fraglich (Oberschenkel)",
      "rolle": "Stammspieler",
-     "tore": 1,
-     "vorlagen": 1,
-     "abzug": 0.04
-    },
-    {
-     "name": "Steve Mounié",
-     "pos": "Sturm",
-     "grund": "verletzt (Aufbautraining)",
-     "rolle": "Ersatz",
-     "tore": 0,
-     "vorlagen": 0,
-     "abzug": 0
+     "abzug": 0.01
     }
-   ],
-   "aufstellung": {
-    "zeit": "2026-12-05T14:43:00+01:00",
-    "quelle": "Bulinews (Confirmed Lineups)",
-    "gegner": "1. FC Köln"
-   }
+   ]
   },
   {
    "name": "1. FSV Mainz 05",
    "keys": [
     "mainz"
    ],
-   "tore": 21,
+   "tore": 24,
    "angriff": 0.0,
-   "abwehr": 0.04,
+   "abwehr": 0.03,
    "xg": {
-    "xg": 19.8,
-    "xga": 20.2,
-    "spiele": 11
+    "xg": 21.3,
+    "xga": 19.6,
+    "spiele": 12
    },
    "extra": [],
    "spieler": [
     {
      "name": "Kacper Potulski",
      "pos": "IV",
-     "grund": "verletzt (Muskelverletzung im Oberschenkel)",
+     "grund": "verletzt (Muskelverletzung)",
      "rolle": "Stammspieler",
      "tore": 0,
      "vorlagen": 0,
      "abzug": 0.03
     },
     {
-     "name": "Phillipp Mwene",
-     "pos": "AV",
-     "grund": "auf der Bank",
-     "rolle": "Stammspieler",
-     "tore": 1,
-     "vorlagen": 1,
-     "abzug": 0.01
-    },
-    {
      "name": "Dominik Kohr",
      "pos": "DM",
-     "grund": "verletzt (Syndesmoseverletzung, operiert)",
+     "grund": "verletzt (Sprunggelenk, operiert)",
      "rolle": "Ersatz",
      "tore": 0,
      "vorlagen": 0,
@@ -941,50 +713,29 @@
     {
      "name": "Silas Katompa Mvumpa",
      "pos": "Flügel",
-     "grund": "verletzt (nach Schienbeinbruch)",
+     "grund": "verletzt (Trainingsrückstand nach Schienbeinbruch)",
      "rolle": "Ersatz",
      "tore": 0,
      "vorlagen": 0,
-     "abzug": 0
+     "abzug": 0.0
     }
-   ],
-   "aufstellung": {
-    "zeit": "2026-12-05T14:43:00+01:00",
-    "quelle": "Bulinews (Confirmed Lineups), ysscores",
-    "gegner": "RB Leipzig"
-   }
+   ]
   },
   {
    "name": "Borussia Mönchengladbach",
    "keys": [
     "gladbach"
    ],
-   "tore": 15,
-   "angriff": 0.03,
+   "tore": 16,
+   "angriff": 0.01,
    "abwehr": 0.04,
    "xg": {
-    "xg": 17.7,
-    "xga": 25.4,
-    "spiele": 11
+    "xg": 17.8,
+    "xga": 26.5,
+    "spiele": 12
    },
-   "extra": [
-    {
-     "datum": "2026-12-01",
-     "wettbewerb": "DFB-Pokal",
-     "auswaerts": false,
-     "gegner": "SV Darmstadt 98"
-    }
-   ],
+   "extra": [],
    "spieler": [
-    {
-     "name": "Robin Hack",
-     "pos": "Flügel",
-     "grund": "verletzt (Muskelverletzung)",
-     "rolle": "Stammspieler",
-     "tore": 0,
-     "vorlagen": 0,
-     "abzug": 0.03
-    },
     {
      "name": "Lukas Ullrich",
      "pos": "AV",
@@ -1013,17 +764,8 @@
     {
      "name": "Daiki Hashioka",
      "pos": "AV",
-     "grund": "verletzt",
+     "grund": "verletzt (Muskelverletzung)",
      "rolle": "Ersatz",
-     "abzug": 0.0
-    },
-    {
-     "name": "Fritz Fleck",
-     "pos": "ZM",
-     "grund": "verletzt",
-     "rolle": "Ersatz",
-     "tore": 0,
-     "vorlagen": 0,
      "abzug": 0.0
     }
    ]
@@ -1033,54 +775,27 @@
    "keys": [
     "union"
    ],
-   "tore": 9,
-   "angriff": 0.09,
-   "abwehr": 0.09,
+   "tore": 10,
+   "angriff": 0.01,
+   "abwehr": 0.06,
    "xg": {
-    "xg": 11.8,
-    "xga": 24.7,
-    "spiele": 11
+    "xg": 12.2,
+    "xga": 27.7,
+    "spiele": 12
    },
    "extra": [],
    "spieler": [
     {
-     "name": "Rani Khedira",
-     "pos": "DM",
-     "grund": "verletzt",
-     "rolle": "Leistungsträger",
-     "tore": 0,
-     "vorlagen": 0,
-     "abzug": 0.06
-    },
-    {
      "name": "Felix Uduokhai",
      "pos": "IV",
-     "grund": "verletzt (Muskelverletzung)",
+     "grund": "verletzt (Oberschenkel)",
      "rolle": "Stammspieler",
      "abzug": 0.03
-    },
-    {
-     "name": "Josip Juranović",
-     "pos": "AV",
-     "grund": "krank",
-     "rolle": "Stammspieler",
-     "tore": 0,
-     "vorlagen": 2,
-     "abzug": 0.03
-    },
-    {
-     "name": "Livan Burcu",
-     "pos": "Flügel",
-     "grund": "verletzt",
-     "rolle": "Stammspieler",
-     "tore": 1,
-     "vorlagen": 0,
-     "abzug": 0.06
     },
     {
      "name": "Stanley Nsoki",
      "pos": "IV",
-     "grund": "verletzt (Muskelverletzung)",
+     "grund": "verletzt (Wade)",
      "rolle": "Ersatz",
      "abzug": 0.0
     },
@@ -1099,6 +814,24 @@
      "tore": 0,
      "vorlagen": 0,
      "abzug": 0.0
+    },
+    {
+     "name": "Rani Khedira",
+     "pos": "DM",
+     "grund": "fraglich (Verletzung)",
+     "rolle": "Leistungsträger",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.03
+    },
+    {
+     "name": "Josip Juranović",
+     "pos": "AV",
+     "grund": "fraglich (krank)",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 2,
+     "abzug": 0.01
     }
    ]
   },
@@ -1108,21 +841,14 @@
     "koeln"
    ],
    "tore": 16,
-   "angriff": 0.11,
-   "abwehr": 0.07,
+   "angriff": 0.1,
+   "abwehr": 0.06,
    "xg": {
-    "xg": 17.9,
-    "xga": 17.6,
-    "spiele": 11
+    "xg": 18.0,
+    "xga": 17.3,
+    "spiele": 12
    },
-   "extra": [
-    {
-     "datum": "2026-12-01",
-     "wettbewerb": "DFB-Pokal",
-     "auswaerts": true,
-     "gegner": "Holstein Kiel"
-    }
-   ],
+   "extra": [],
    "spieler": [
     {
      "name": "Ellyes Skhiri",
@@ -1143,15 +869,6 @@
      "abzug": 0.06
     },
     {
-     "name": "Tom Krauß",
-     "pos": "ZM",
-     "grund": "fraglich (angeschlagen)",
-     "rolle": "Stammspieler",
-     "tore": 0,
-     "vorlagen": 0,
-     "abzug": 0.01
-    },
-    {
      "name": "Alessio Castro-Montes",
      "pos": "AV",
      "grund": "verletzt (Wade)",
@@ -1161,9 +878,23 @@
      "abzug": 0.03
     },
     {
+     "name": "Timo Hübers",
+     "pos": "IV",
+     "grund": "verletzt (Knieverletzung)",
+     "rolle": "Ersatz",
+     "abzug": 0.0
+    },
+    {
+     "name": "Schmied",
+     "pos": "ZM",
+     "grund": "verletzt (Muskelverletzung)",
+     "rolle": "Ersatz",
+     "abzug": 0.0
+    },
+    {
      "name": "Imad Rondić",
      "pos": "Sturm",
-     "grund": "verletzt (Muskelverletzung)",
+     "grund": "fraglich (Muskelverletzung)",
      "rolle": "Rotationsspieler",
      "tore": 0,
      "vorlagen": 0,
@@ -1172,23 +903,11 @@
     {
      "name": "Rav van den Berg",
      "pos": "IV",
-     "grund": "verletzt (Muskelverletzung)",
+     "grund": "fraglich (Muskelverletzung)",
      "rolle": "Ersatz",
-     "abzug": 0
-    },
-    {
-     "name": "Timo Hübers",
-     "pos": "IV",
-     "grund": "verletzt (Knieverletzung)",
-     "rolle": "Ersatz",
-     "abzug": 0
+     "abzug": 0.0
     }
-   ],
-   "aufstellung": {
-    "zeit": "2026-12-05T14:43:00+01:00",
-    "quelle": "Bulinews (Confirmed Lineups)",
-    "gegner": "FC Augsburg"
-   }
+   ]
   },
   {
    "name": "FC Schalke 04",
@@ -1196,12 +915,12 @@
     "schalke"
    ],
    "tore": 6,
-   "angriff": 0.04,
-   "abwehr": 0.08,
+   "angriff": 0.03,
+   "abwehr": 0.06,
    "xg": {
-    "xg": 13.0,
-    "xga": 23.8,
-    "spiele": 11
+    "xg": 13.9,
+    "xga": 27.4,
+    "spiele": 12
    },
    "extra": [],
    "spieler": [
@@ -1223,25 +942,30 @@
      "abzug": 0.03
     },
     {
-     "name": "Timo Becker",
-     "pos": "IV",
-     "grund": "nicht im Kader (Trainingsrückstand)",
-     "rolle": "Stammspieler",
-     "abzug": 0.03
+     "name": "Højlund",
+     "pos": "ZM",
+     "grund": "verletzt (Achillessehne)",
+     "rolle": "Rotationsspieler",
+     "abzug": 0.01
     },
     {
-     "name": "Ron Schallenberg",
-     "pos": "DM",
-     "grund": "nicht im Kader (Trainingsrückstand)",
+     "name": "Siebeking",
+     "pos": "ZM",
+     "grund": "verletzt (Bauchmuskulatur)",
      "rolle": "Rotationsspieler",
-     "tore": 0,
-     "vorlagen": 0,
+     "abzug": 0.01
+    },
+    {
+     "name": "Tanaka",
+     "pos": "ZM",
+     "grund": "krank",
+     "rolle": "Rotationsspieler",
      "abzug": 0.01
     },
     {
      "name": "Luca Vozar",
      "pos": "DM",
-     "grund": "nicht im Kader (Trainingsrückstand)",
+     "grund": "verletzt (Muskelverletzung)",
      "rolle": "Ersatz",
      "tore": 0,
      "vorlagen": 0,
@@ -1254,32 +978,18 @@
      "rolle": "Ersatz",
      "tore": 0,
      "vorlagen": 0,
-     "abzug": 0
+     "abzug": 0.0
     },
     {
-     "name": "Edin Džeko",
-     "pos": "Sturm",
-     "grund": "auf der Bank",
+     "name": "Ron Schallenberg",
+     "pos": "DM",
+     "grund": "fraglich (Beinverletzung)",
      "rolle": "Rotationsspieler",
      "tore": 0,
      "vorlagen": 0,
      "abzug": 0.01
-    },
-    {
-     "name": "Junior Adamu",
-     "pos": "Flügel",
-     "grund": "auf der Bank",
-     "rolle": "Stammspieler",
-     "tore": 0,
-     "vorlagen": 0,
-     "abzug": 0.01
     }
-   ],
-   "aufstellung": {
-    "zeit": "2026-12-06T14:43:00+01:00",
-    "quelle": "SchalkeTOTAL, footy.de/BVBWLD, OneFootball/Yahoo Sports; Bank lt. kicker-Kader",
-    "gegner": "Borussia Dortmund"
-   }
+   ]
   },
   {
    "name": "SC Paderborn 07",
@@ -1287,19 +997,19 @@
     "paderborn"
    ],
    "tore": 16,
-   "angriff": 0.0,
+   "angriff": 0.01,
    "abwehr": 0.01,
    "xg": {
-    "xg": 16.3,
-    "xga": 18.0,
-    "spiele": 11
+    "xg": 18.2,
+    "xga": 21.6,
+    "spiele": 12
    },
    "extra": [],
    "spieler": [
     {
-     "name": "Marcel Hoffmeier",
-     "pos": "IV",
-     "grund": "verletzt (Muskelverletzung)",
+     "name": "Curda",
+     "pos": "ZM",
+     "grund": "verletzt (Oberschenkel)",
      "rolle": "Rotationsspieler",
      "abzug": 0.01
     },
@@ -1311,45 +1021,31 @@
      "tore": 0,
      "vorlagen": 0,
      "abzug": 0.0
+    },
+    {
+     "name": "Schubert",
+     "pos": "IV",
+     "grund": "fraglich (krank)",
+     "rolle": "Rotationsspieler",
+     "abzug": 0.01
     }
-   ],
-   "aufstellung": {
-    "zeit": "2026-12-04T19:37:00+01:00",
-    "quelle": "Bulinews/Yahoo Sports (Confirmed Lineups)",
-    "gegner": "FC Bayern München"
-   }
+   ]
   },
   {
    "name": "SV Elversberg",
    "keys": [
     "elversberg"
    ],
-   "tore": 17,
-   "angriff": 0.11,
-   "abwehr": 0.03,
+   "tore": 22,
+   "angriff": 0.01,
+   "abwehr": 0.01,
    "xg": {
-    "xg": 17.6,
-    "xga": 23.2,
-    "spiele": 11
+    "xg": 19.0,
+    "xga": 24.0,
+    "spiele": 12
    },
    "extra": [],
    "spieler": [
-    {
-     "name": "Nicholas Mickelson",
-     "pos": "AV",
-     "grund": "auf der Bank",
-     "rolle": "Rotationsspieler",
-     "abzug": 0.01
-    },
-    {
-     "name": "Noah Darvich",
-     "pos": "OM",
-     "grund": "auf der Bank",
-     "rolle": "Rotationsspieler",
-     "tore": 0,
-     "vorlagen": 1,
-     "abzug": 0.01
-    },
     {
      "name": "Luis Seifert",
      "pos": "IV",
@@ -1358,58 +1054,42 @@
      "abzug": 0.0
     },
     {
+     "name": "Campbell",
+     "pos": "Flügel",
+     "grund": "verletzt (muskuläre Probleme)",
+     "rolle": "Rotationsspieler",
+     "abzug": 0.01
+    },
+    {
      "name": "Jan Gyamerah",
      "pos": "AV",
-     "grund": "nicht im Kader",
+     "grund": "fraglich (krank)",
      "rolle": "Stammspieler",
      "tore": 0,
      "vorlagen": 0,
-     "abzug": 0.03
-    },
-    {
-     "name": "Maurice Krattenmacher",
-     "pos": "Flügel",
-     "grund": "auf der Bank",
-     "rolle": "Stammspieler",
-     "tore": 4,
-     "vorlagen": 1,
-     "abzug": 0.07
-    },
-    {
-     "name": "David Mokwa",
-     "pos": "Sturm",
-     "grund": "auf der Bank",
-     "rolle": "Stammspieler",
-     "tore": 2,
-     "vorlagen": 1,
-     "abzug": 0.04
+     "abzug": 0.01
     }
-   ],
-   "aufstellung": {
-    "zeit": "2026-12-06T16:43:00+01:00",
-    "quelle": "ysscores/YallaShoot Lineups, spox.com (Aufstellungen 16:30)",
-    "gegner": "VfB Stuttgart"
-   }
+   ]
   },
   {
    "name": "Hamburger SV",
    "keys": [
     "hamburg"
    ],
-   "tore": 10,
-   "angriff": 0.16,
-   "abwehr": 0.11,
+   "tore": 12,
+   "angriff": 0.13,
+   "abwehr": 0.12,
    "xg": {
-    "xg": 12.4,
-    "xga": 19.6,
-    "spiele": 11
+    "xg": 15.1,
+    "xga": 20.4,
+    "spiele": 12
    },
    "extra": [],
    "spieler": [
     {
      "name": "Miro Muheim",
      "pos": "AV",
-     "grund": "verletzt (Muskelfaserriss in der Wade)",
+     "grund": "verletzt (Wade)",
      "rolle": "Leistungsträger",
      "tore": 3,
      "vorlagen": 1,
@@ -1425,38 +1105,33 @@
      "abzug": 0.06
     },
     {
-     "name": "Albert Sambi Lokonga",
-     "pos": "ZM",
-     "grund": "verletzt (Faszienverletzung in der Wade)",
-     "rolle": "Stammspieler",
-     "tore": 0,
-     "vorlagen": 1,
-     "abzug": 0.04
-    },
-    {
      "name": "Yussuf Poulsen",
      "pos": "Sturm",
-     "grund": "verletzt (Oberschenkel)",
+     "grund": "verletzt (Wade)",
      "rolle": "Stammspieler",
      "tore": 2,
      "vorlagen": 0,
-     "abzug": 0.1
+     "abzug": 0.08
+    },
+    {
+     "name": "Warmed Omari",
+     "pos": "IV",
+     "grund": "verletzt (Sprunggelenk)",
+     "rolle": "Stammspieler",
+     "abzug": 0.03
+    },
+    {
+     "name": "Immanuel Pherai",
+     "pos": "OM",
+     "grund": "krank",
+     "rolle": "Rotationsspieler",
+     "abzug": 0.01
     },
     {
      "name": "Bilal Nadir",
      "pos": "ZM",
-     "grund": "verletzt (Muskelverletzung)",
+     "grund": "verletzt (Oberschenkel)",
      "rolle": "Rotationsspieler",
-     "tore": 0,
-     "vorlagen": 0,
-     "abzug": 0.01
-    },
-    {
-     "name": "Kofi Amoako",
-     "pos": "ZM",
-     "grund": "fraglich (Verletzung)",
-     "rolle": "Rotationsspieler",
-     "marktwert": 3.6,
      "tore": 0,
      "vorlagen": 0,
      "abzug": 0.01
