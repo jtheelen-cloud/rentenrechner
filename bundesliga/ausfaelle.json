@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-11",
- "aktualisiert": "2026-12-12T14:45:00+01:00",
+ "aktualisiert": "2026-12-12T17:42:00+01:00",
  "gueltig_ab": "2026-12-11",
  "gueltig_bis": "2026-12-13",
  "spieltag": 13,
@@ -19,7 +19,8 @@
   "https://bvbwld.de/2026/12/12/abc-so-startet-der-bvb-gegen-augsburg/",
   "https://www.ysscores.com/en/lineup/5881253/1.FC-K%C3%B6ln-vs-RB-Leipzig",
   "https://bulinews.com/confirmed-lineups-paderborn-07-elversberg",
-  "https://www.bvb.de/de/de/aktuelles/news/news.html/2026/12/6/Derbysieger-Der-BVB-triumphiert-auf-Schalke.html"
+  "https://www.bvb.de/de/de/aktuelles/news/news.html/2026/12/6/Derbysieger-Der-BVB-triumphiert-auf-Schalke.html",
+  "https://www.whoscored.com/news/Z6fAjblJZ0ei3chb30bdZw/show/borussia-m-gladbach-vs-eintracht-frankfurt-confirmed-lineups"
  ],
  "teams": [
   {
@@ -488,8 +489,8 @@
     "frankfurt"
    ],
    "tore": 20,
-   "angriff": 0.01,
-   "abwehr": 0.07,
+   "angriff": 0.04,
+   "abwehr": 0.08,
    "xg": {
     "xg": 19.9,
     "xga": 21.7,
@@ -521,8 +522,31 @@
      "tore": 0,
      "vorlagen": 0,
      "abzug": 0.0
+    },
+    {
+     "name": "Mario Götze",
+     "pos": "OM",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.01
+    },
+    {
+     "name": "Raphael Nwadike",
+     "pos": "DM",
+     "grund": "nicht im Kader",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.03
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-12-12T17:42:00+01:00",
+    "quelle": "WhoScored (Confirmed Lineups) / sge4ever.de / bmg-news.de",
+    "gegner": "Borussia Mönchengladbach"
+   }
   },
   {
    "name": "SC Freiburg",
@@ -855,9 +879,14 @@
      "pos": "AV",
      "grund": "verletzt (Muskelverletzung)",
      "rolle": "Ersatz",
-     "abzug": 0.0
+     "abzug": 0
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-12-12T17:42:00+01:00",
+    "quelle": "WhoScored (Confirmed Lineups) / sge4ever.de / bmg-news.de",
+    "gegner": "Eintracht Frankfurt"
+   }
   },
   {
    "name": "1. FC Union Berlin",
