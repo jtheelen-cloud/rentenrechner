@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-11",
- "aktualisiert": "2026-12-11T19:43:00+01:00",
+ "aktualisiert": "2026-12-12T14:45:00+01:00",
  "gueltig_ab": "2026-12-11",
  "gueltig_bis": "2026-12-13",
  "spieltag": 13,
@@ -15,7 +15,11 @@
   "https://ran.joyn.de/sports/fussball/europa-league/europa-league2627-mit-bayer-leverkusen-und-hoffenheim-heute-live-wann-spielen-die-deutschen-klubs-178257",
   "https://www.uefa.com/uefaconferenceleague/clubs/59880--freiburg/matches/",
   "https://www.uefa.com/uefaeuropaleague/match/85056--leverkusen-vs-besiktas/matchinfo",
-  "https://www.fussballnationalmannschaft.net/fussball-heute-liveticker-hsv-schalke-bundesliga-123352919.html"
+  "https://www.fussballnationalmannschaft.net/fussball-heute-liveticker-hsv-schalke-bundesliga-123352919.html",
+  "https://bvbwld.de/2026/12/12/abc-so-startet-der-bvb-gegen-augsburg/",
+  "https://www.ysscores.com/en/lineup/5881253/1.FC-K%C3%B6ln-vs-RB-Leipzig",
+  "https://bulinews.com/confirmed-lineups-paderborn-07-elversberg",
+  "https://www.bvb.de/de/de/aktuelles/news/news.html/2026/12/6/Derbysieger-Der-BVB-triumphiert-auf-Schalke.html"
  ],
  "teams": [
   {
@@ -144,7 +148,7 @@
      "rolle": "Ersatz",
      "tore": 0,
      "vorlagen": 0,
-     "abzug": 0.0
+     "abzug": 0
     },
     {
      "name": "Justin Lerma",
@@ -181,13 +185,6 @@
      "abzug": 0.01
     },
     {
-     "name": "Waldemar Anton",
-     "pos": "IV",
-     "grund": "fraglich (krank)",
-     "rolle": "Leistungsträger",
-     "abzug": 0.03
-    },
-    {
      "name": "Marcel Sabitzer",
      "pos": "ZM",
      "grund": "fraglich (angeschlagen)",
@@ -204,8 +201,31 @@
      "tore": 0,
      "vorlagen": 0,
      "abzug": 0.01
+    },
+    {
+     "name": "Filippo Mané",
+     "pos": "IV",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.01
+    },
+    {
+     "name": "Ramy Bensebaini",
+     "pos": "AV",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.01
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-12-12T14:45:00+01:00",
+    "quelle": "bvbwld.de (Startelf bestätigt 14:31)",
+    "gegner": "FC Augsburg"
+   }
   },
   {
    "name": "Bayer 04 Leverkusen",
@@ -280,8 +300,8 @@
     "leipzig"
    ],
    "tore": 35,
-   "angriff": 0.02,
-   "abwehr": 0.03,
+   "angriff": 0.07,
+   "abwehr": 0.1,
    "xg": {
     "xg": 29.0,
     "xga": 18.0,
@@ -322,16 +342,84 @@
      "rolle": "Ersatz",
      "tore": 0,
      "vorlagen": 0,
-     "abzug": 0.0
+     "abzug": 0
     },
     {
      "name": "Maxime Estève",
      "pos": "IV",
-     "grund": "fraglich (Kopfverletzung)",
+     "grund": "verletzt (Schädelprellung)",
      "rolle": "Rotationsspieler",
      "abzug": 0.01
+    },
+    {
+     "name": "Castello Lukeba",
+     "pos": "IV",
+     "grund": "verletzt (muskuläre Probleme)",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.03
+    },
+    {
+     "name": "Benjamin Henrichs",
+     "pos": "AV",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.01
+    },
+    {
+     "name": "Max Finkgräfe",
+     "pos": "AV",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.01
+    },
+    {
+     "name": "Rocco Reitz",
+     "pos": "DM",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.01
+    },
+    {
+     "name": "Andrija Maksimović",
+     "pos": "OM",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.01
+    },
+    {
+     "name": "Christopher Nkunku",
+     "pos": "Sturm",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.01
+    },
+    {
+     "name": "Tidiam Gomis",
+     "pos": "Sturm",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.01
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-12-12T14:45:00+01:00",
+    "quelle": "ysscores.com (Aufstellung inkl. Bank)",
+    "gegner": "1. FC Köln"
+   }
   },
   {
    "name": "VfB Stuttgart",
@@ -842,8 +930,8 @@
     "koeln"
    ],
    "tore": 16,
-   "angriff": 0.1,
-   "abwehr": 0.06,
+   "angriff": 0.13,
+   "abwehr": 0.07,
    "xg": {
     "xg": 18.0,
     "xga": 17.3,
@@ -883,7 +971,7 @@
      "pos": "IV",
      "grund": "verletzt (Knieverletzung)",
      "rolle": "Ersatz",
-     "abzug": 0.0
+     "abzug": 0
     },
     {
      "name": "Schmied",
@@ -895,7 +983,7 @@
     {
      "name": "Imad Rondić",
      "pos": "Sturm",
-     "grund": "fraglich (Muskelverletzung)",
+     "grund": "verletzt (Oberschenkel)",
      "rolle": "Rotationsspieler",
      "tore": 0,
      "vorlagen": 0,
@@ -904,11 +992,43 @@
     {
      "name": "Rav van den Berg",
      "pos": "IV",
-     "grund": "fraglich (Muskelverletzung)",
+     "grund": "verletzt (Muskelverletzung)",
      "rolle": "Ersatz",
-     "abzug": 0.0
+     "abzug": 0
+    },
+    {
+     "name": "Marvin Schwäbe",
+     "pos": "Tor",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.01
+    },
+    {
+     "name": "Jan Thielmann",
+     "pos": "Flügel",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.01
+    },
+    {
+     "name": "Marius Bülter",
+     "pos": "Sturm",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.01
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-12-12T14:45:00+01:00",
+    "quelle": "ysscores.com (Aufstellung inkl. Bank)",
+    "gegner": "RB Leipzig"
+   }
   },
   {
    "name": "FC Schalke 04",
@@ -1022,7 +1142,7 @@
    ],
    "tore": 16,
    "angriff": 0.01,
-   "abwehr": 0.01,
+   "abwehr": 0.02,
    "xg": {
     "xg": 18.2,
     "xga": 21.6,
@@ -1033,7 +1153,7 @@
     {
      "name": "Curda",
      "pos": "ZM",
-     "grund": "verletzt (Oberschenkel)",
+     "grund": "verletzt (Oberschenkelbruch, ca. 4 Monate)",
      "rolle": "Rotationsspieler",
      "abzug": 0.01
     },
@@ -1052,8 +1172,22 @@
      "grund": "fraglich (krank)",
      "rolle": "Rotationsspieler",
      "abzug": 0.01
+    },
+    {
+     "name": "Zeitler",
+     "pos": "ZM",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.01
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-12-12T14:45:00+01:00",
+    "quelle": "bulinews.com (Confirmed Lineups)",
+    "gegner": "SV Elversberg"
+   }
   },
   {
    "name": "SV Elversberg",
@@ -1075,7 +1209,7 @@
      "pos": "IV",
      "grund": "verletzt (Sprunggelenk)",
      "rolle": "Ersatz",
-     "abzug": 0.0
+     "abzug": 0
     },
     {
      "name": "Campbell",
@@ -1093,7 +1227,12 @@
      "vorlagen": 0,
      "abzug": 0.01
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-12-12T14:45:00+01:00",
+    "quelle": "bulinews.com (Confirmed Lineups)",
+    "gegner": "SC Paderborn 07"
+   }
   },
   {
    "name": "Hamburger SV",
