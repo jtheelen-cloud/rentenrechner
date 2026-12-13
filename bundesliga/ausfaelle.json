@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-11",
- "aktualisiert": "2026-12-13T14:39:00+01:00",
+ "aktualisiert": "2026-12-13T16:43:00+01:00",
  "gueltig_ab": "2026-12-11",
  "gueltig_bis": "2026-12-13",
  "spieltag": 13,
@@ -21,7 +21,9 @@
   "https://bulinews.com/confirmed-lineups-paderborn-07-elversberg",
   "https://www.bvb.de/de/de/aktuelles/news/news.html/2026/12/6/Derbysieger-Der-BVB-triumphiert-auf-Schalke.html",
   "https://www.whoscored.com/news/Z6fAjblJZ0ei3chb30bdZw/show/borussia-m-gladbach-vs-eintracht-frankfurt-confirmed-lineups",
-  "https://bulinews.com/confirmed-lineups-mainz-05-freiburg"
+  "https://bulinews.com/confirmed-lineups-mainz-05-freiburg",
+  "https://www.ysscores.com/en/lineup/5881255/TSG-1899-Hoffenheim-vs-FC-Bayern-Munich",
+  "https://fcbinside.de/2026/12/13/wer-ersetzt-olise-so-startet-der-fc-bayern-bei-der-tsg-hoffenheim/"
  ],
  "teams": [
   {
@@ -30,8 +32,8 @@
     "bayern"
    ],
    "tore": 31,
-   "angriff": 0.36,
-   "abwehr": 0.12,
+   "angriff": 0.4,
+   "abwehr": 0.15,
    "xg": {
     "xg": 34.8,
     "xga": 12.9,
@@ -102,8 +104,41 @@
      "grund": "verletzt (Teilsehnenriss im Fuß)",
      "rolle": "Leistungsträger",
      "abzug": 0.06
+    },
+    {
+     "name": "Michael Olise",
+     "pos": "Flügel",
+     "grund": "verletzt (Fußprobleme)",
+     "rolle": "Weltklasse",
+     "marktwert": 170,
+     "tore": 7,
+     "vorlagen": 3,
+     "abzug": 0.15
+    },
+    {
+     "name": "Min-jae Kim",
+     "pos": "IV",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.01
+    },
+    {
+     "name": "Sacha Boey",
+     "pos": "AV",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.01
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-12-13T16:43:00+01:00",
+    "quelle": "ysscores.com (Aufstellung inkl. Bank), fcbinside.de",
+    "gegner": "TSG Hoffenheim"
+   }
   },
   {
    "name": "Borussia Dortmund",
@@ -630,7 +665,7 @@
     "hoffenheim"
    ],
    "tore": 17,
-   "angriff": 0.03,
+   "angriff": 0.05,
    "abwehr": 0.12,
    "xg": {
     "xg": 21.1,
@@ -686,13 +721,27 @@
     {
      "name": "Andrej Kramarić",
      "pos": "Sturm",
-     "grund": "fraglich (Prellung)",
+     "grund": "auf der Bank",
      "rolle": "Leistungsträger",
      "tore": 1,
      "vorlagen": 2,
      "abzug": 0.03
+    },
+    {
+     "name": "Patrick Wimmer",
+     "pos": "Flügel",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.01
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-12-13T16:43:00+01:00",
+    "quelle": "ysscores.com (Aufstellung inkl. Bank)",
+    "gegner": "FC Bayern München"
+   }
   },
   {
    "name": "SV Werder Bremen",
