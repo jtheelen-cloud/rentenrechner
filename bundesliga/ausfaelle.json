@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-11",
- "aktualisiert": "2026-12-13T16:43:00+01:00",
+ "aktualisiert": "2026-12-13T18:43:00+01:00",
  "gueltig_ab": "2026-12-11",
  "gueltig_bis": "2026-12-13",
  "spieltag": 13,
@@ -23,7 +23,9 @@
   "https://www.whoscored.com/news/Z6fAjblJZ0ei3chb30bdZw/show/borussia-m-gladbach-vs-eintracht-frankfurt-confirmed-lineups",
   "https://bulinews.com/confirmed-lineups-mainz-05-freiburg",
   "https://www.ysscores.com/en/lineup/5881255/TSG-1899-Hoffenheim-vs-FC-Bayern-Munich",
-  "https://fcbinside.de/2026/12/13/wer-ersetzt-olise-so-startet-der-fc-bayern-bei-der-tsg-hoffenheim/"
+  "https://fcbinside.de/2026/12/13/wer-ersetzt-olise-so-startet-der-fc-bayern-bei-der-tsg-hoffenheim/",
+  "https://www.deichstube.de/news/werder-bremen-live-ticker-bayer-leverkusen-liveticker-tannenbaum-trikot-svw-bundesliga-news-niclas-fuellkrug-tore-zr-94635333.html",
+  "https://bulinews.com/confirmed-lineups-werder-bremen-bayer-leverkusen"
  ],
  "teams": [
   {
@@ -270,7 +272,7 @@
     "leverkusen"
    ],
    "tore": 29,
-   "angriff": 0.02,
+   "angriff": 0.05,
    "abwehr": 0.04,
    "xg": {
     "xg": 27.6,
@@ -311,7 +313,7 @@
      "rolle": "Ersatz",
      "tore": 0,
      "vorlagen": 0,
-     "abzug": 0.0
+     "abzug": 0
     },
     {
      "name": "Kennet Eichhorn",
@@ -328,8 +330,31 @@
      "grund": "fraglich (krank)",
      "rolle": "Rotationsspieler",
      "abzug": 0.01
+    },
+    {
+     "name": "Patrik Schick",
+     "pos": "Sturm",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.01
+    },
+    {
+     "name": "Nathan Tella",
+     "pos": "Flügel",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.01
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-12-13T18:43:00+01:00",
+    "quelle": "DeichStube-Liveticker / Bulinews",
+    "gegner": "SV Werder Bremen"
+   }
   },
   {
    "name": "RB Leipzig",
@@ -750,7 +775,7 @@
    ],
    "tore": 25,
    "angriff": 0.03,
-   "abwehr": 0.02,
+   "abwehr": 0.05,
    "xg": {
     "xg": 17.5,
     "xga": 19.2,
@@ -797,19 +822,19 @@
      "rolle": "Ersatz",
      "tore": 0,
      "vorlagen": 0,
-     "abzug": 0.0
+     "abzug": 0
     },
     {
      "name": "Moussa N'Diaye",
      "pos": "AV",
      "grund": "verletzt (Leistenverletzung)",
      "rolle": "Ersatz",
-     "abzug": 0.0
+     "abzug": 0
     },
     {
      "name": "Justin Njinmah",
      "pos": "Flügel",
-     "grund": "fraglich (Muskelverletzung)",
+     "grund": "auf der Bank",
      "rolle": "Rotationsspieler",
      "tore": 2,
      "vorlagen": 0,
@@ -818,12 +843,26 @@
     {
      "name": "Niklas Stark",
      "pos": "IV",
-     "grund": "fraglich (krank)",
+     "grund": "auf der Bank",
      "rolle": "Ersatz",
      "marktwert": 1.8,
      "abzug": 0.0
+    },
+    {
+     "name": "Olivier Deman",
+     "pos": "AV",
+     "grund": "nicht im Kader",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.03
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-12-13T18:43:00+01:00",
+    "quelle": "DeichStube-Liveticker / Bulinews",
+    "gegner": "Bayer 04 Leverkusen"
+   }
   },
   {
    "name": "FC Augsburg",
