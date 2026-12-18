@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-11",
- "aktualisiert": "2026-12-13T18:43:00+01:00",
+ "aktualisiert": "2026-12-18T05:36:00+01:00",
  "gueltig_ab": "2026-12-11",
  "gueltig_bis": "2026-12-13",
  "spieltag": 13,
@@ -25,7 +25,11 @@
   "https://www.ysscores.com/en/lineup/5881255/TSG-1899-Hoffenheim-vs-FC-Bayern-Munich",
   "https://fcbinside.de/2026/12/13/wer-ersetzt-olise-so-startet-der-fc-bayern-bei-der-tsg-hoffenheim/",
   "https://www.deichstube.de/news/werder-bremen-live-ticker-bayer-leverkusen-liveticker-tannenbaum-trikot-svw-bundesliga-news-niclas-fuellkrug-tore-zr-94635333.html",
-  "https://bulinews.com/confirmed-lineups-werder-bremen-bayer-leverkusen"
+  "https://bulinews.com/confirmed-lineups-werder-bremen-bayer-leverkusen",
+  "https://www.fussballdaten.de/news/olise-weitere-stars-bayern-drohen-noch-mehr-ausfaelle/",
+  "https://fcbinside.de/2026/12/17/neue-personalsorgen-bei-bayern-kompany-aussagen-lassen-aufhorchen/",
+  "https://bremen.t-online.de/region/bremen/id_101582296/personalnot-bei-werder-bremen-diese-zehn-spieler-fehlen-gegen-bayern.html",
+  "https://www.ligainsider.de/sv-werder-bremen/2/"
  ],
  "teams": [
   {
@@ -35,7 +39,7 @@
    ],
    "tore": 31,
    "angriff": 0.4,
-   "abwehr": 0.15,
+   "abwehr": 0.12,
    "xg": {
     "xg": 34.8,
     "xga": 12.9,
@@ -63,7 +67,7 @@
     {
      "name": "Jamal Musiala",
      "pos": "OM",
-     "grund": "verletzt (Muskelfaserriss)",
+     "grund": "verletzt (Muskelfaserriss, Rückkehr frühestens Januar)",
      "rolle": "Topspieler",
      "marktwert": 80,
      "tore": 1,
@@ -83,7 +87,7 @@
     {
      "name": "Joshua Kimmich",
      "pos": "DM",
-     "grund": "gesperrt (Rote Karte, 3 Spiele)",
+     "grund": "gesperrt (Rote Karte, letztes Spiel der Sperre)",
      "rolle": "Leistungsträger",
      "marktwert": 35,
      "tore": 1,
@@ -110,27 +114,18 @@
     {
      "name": "Michael Olise",
      "pos": "Flügel",
-     "grund": "verletzt (Fußprobleme)",
+     "grund": "fraglich (Fußprellung)",
      "rolle": "Weltklasse",
      "marktwert": 170,
      "tore": 7,
      "vorlagen": 3,
-     "abzug": 0.15
+     "abzug": 0.07
     },
     {
-     "name": "Min-jae Kim",
-     "pos": "IV",
-     "grund": "auf der Bank",
-     "rolle": "Stammspieler",
-     "tore": 0,
-     "vorlagen": 0,
-     "abzug": 0.01
-    },
-    {
-     "name": "Sacha Boey",
-     "pos": "AV",
-     "grund": "auf der Bank",
-     "rolle": "Stammspieler",
+     "name": "Jonas Urbig",
+     "pos": "Tor",
+     "grund": "fraglich (Kopfverletzung, wieder im Torwarttraining)",
+     "rolle": "Rotationsspieler",
      "tore": 0,
      "vorlagen": 0,
      "abzug": 0.01
@@ -775,7 +770,7 @@
    ],
    "tore": 25,
    "angriff": 0.03,
-   "abwehr": 0.05,
+   "abwehr": 0.12,
    "xg": {
     "xg": 17.5,
     "xga": 19.2,
@@ -793,7 +788,7 @@
     {
      "name": "Felix Agu",
      "pos": "AV",
-     "grund": "verletzt (Muskelverletzung)",
+     "grund": "fraglich (Comeback, nur Kurzeinsatz möglich)",
      "rolle": "Rotationsspieler",
      "abzug": 0.01
     },
@@ -832,30 +827,51 @@
      "abzug": 0
     },
     {
-     "name": "Justin Njinmah",
-     "pos": "Flügel",
-     "grund": "auf der Bank",
-     "rolle": "Rotationsspieler",
-     "tore": 2,
-     "vorlagen": 0,
-     "abzug": 0.02
-    },
-    {
-     "name": "Niklas Stark",
-     "pos": "IV",
-     "grund": "auf der Bank",
-     "rolle": "Ersatz",
-     "marktwert": 1.8,
-     "abzug": 0.0
-    },
-    {
      "name": "Olivier Deman",
      "pos": "AV",
-     "grund": "nicht im Kader",
+     "grund": "verletzt (Fußverletzung, bis zur Winterpause)",
      "rolle": "Stammspieler",
      "tore": 0,
      "vorlagen": 0,
      "abzug": 0.03
+    },
+    {
+     "name": "Marco Friedl",
+     "pos": "IV",
+     "grund": "gesperrt (Gelb-Rot gegen Leverkusen)",
+     "rolle": "Leistungsträger",
+     "marktwert": 13,
+     "tore": 1,
+     "vorlagen": 1,
+     "abzug": 0.06
+    },
+    {
+     "name": "Youri Regeer",
+     "pos": "DM",
+     "grund": "verletzt (Gehirnerschütterung)",
+     "rolle": "Stammspieler",
+     "marktwert": 7.1,
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.03
+    },
+    {
+     "name": "Skelly Alvero",
+     "pos": "DM",
+     "grund": "krank (grippaler Infekt)",
+     "rolle": "Ersatz",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.0
+    },
+    {
+     "name": "Kenny Quetant",
+     "pos": "ZM",
+     "grund": "fraglich (grippaler Infekt)",
+     "rolle": "Ersatz",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.0
     }
    ],
    "aufstellung": {
