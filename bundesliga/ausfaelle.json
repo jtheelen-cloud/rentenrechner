@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-18",
- "aktualisiert": "2026-12-19T14:46:00+01:00",
+ "aktualisiert": "2026-12-19T14:47:00+01:00",
  "gueltig_ab": "2026-12-18",
  "gueltig_bis": "2026-12-20",
  "spieltag": 14,
@@ -30,7 +30,9 @@
   "https://www.dfb.de/maenner/wettbewerbe/dfb-pokal/wettbewerbsinformationen",
   "https://www.sportschau.de/fussball/bundesliga/bayern-mit-olise-und-gnabry-gegen-bremen,spielbericht-bayern-muenchen-werder-bremen-112.html",
   "https://bulinews.com/confirmed-lineups-bayer-leverkusen-eintracht-frankfurt",
-  "https://bulinews.com/confirmed-lineups-mainz-05-1-koln"
+  "https://bulinews.com/confirmed-lineups-mainz-05-1-koln",
+  "https://bulinews.com/confirmed-lineups-augsburg-paderborn",
+  "https://bulinews.com/confirmed-lineups-elversberg-hamburger"
  ],
  "teams": [
   {
@@ -757,7 +759,7 @@
     "augsburg"
    ],
    "tore": 31,
-   "angriff": 0.03,
+   "angriff": 0.05,
    "abwehr": 0.04,
    "xg": {
     "xg": 25.8,
@@ -773,7 +775,7 @@
      "rolle": "Ersatz",
      "tore": 0,
      "vorlagen": 0,
-     "abzug": 0.0
+     "abzug": 0
     },
     {
      "name": "Chrislain Matsima",
@@ -808,8 +810,22 @@
      "grund": "fraglich (nach Grippe)",
      "rolle": "Rotationsspieler",
      "abzug": 0.01
+    },
+    {
+     "name": "Rodrigo Ribeiro",
+     "pos": "Sturm",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.01
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-12-19T14:47:00+01:00",
+    "quelle": "bulinews.com",
+    "gegner": "SC Paderborn 07"
+   }
   },
   {
    "name": "1. FSV Mainz 05",
@@ -1155,8 +1171,8 @@
     "paderborn"
    ],
    "tore": 17,
-   "angriff": 0.0,
-   "abwehr": 0.06,
+   "angriff": 0.01,
+   "abwehr": 0.08,
    "xg": {
     "xg": 19.0,
     "xga": 23.9,
@@ -1190,8 +1206,31 @@
      "tore": 0,
      "vorlagen": 0,
      "abzug": 0.0
+    },
+    {
+     "name": "Ruben Müller",
+     "pos": "ZM",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.01
+    },
+    {
+     "name": "Clemens Lippmann",
+     "pos": "ZM",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.01
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-12-19T14:47:00+01:00",
+    "quelle": "bulinews.com",
+    "gegner": "FC Augsburg"
+   }
   },
   {
    "name": "SV Elversberg",
@@ -1217,7 +1256,12 @@
      "vorlagen": 0,
      "abzug": 0.02
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-12-19T14:47:00+01:00",
+    "quelle": "bulinews.com",
+    "gegner": "Hamburger SV"
+   }
   },
   {
    "name": "Hamburger SV",
@@ -1225,8 +1269,8 @@
     "hamburg"
    ],
    "tore": 13,
-   "angriff": 0.03,
-   "abwehr": 0.12,
+   "angriff": 0.07,
+   "abwehr": 0.15,
    "xg": {
     "xg": 16.1,
     "xga": 22.1,
@@ -1269,8 +1313,40 @@
      "tore": 0,
      "vorlagen": 0,
      "abzug": 0.01
+    },
+    {
+     "name": "Daniel Heuer Fernandes",
+     "pos": "Tor",
+     "grund": "nicht im Kader",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.03
+    },
+    {
+     "name": "Fábio Vieira",
+     "pos": "OM",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.01
+    },
+    {
+     "name": "Otto Stange",
+     "pos": "Sturm",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.01
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-12-19T14:47:00+01:00",
+    "quelle": "bulinews.com",
+    "gegner": "SV Elversberg"
+   }
   }
  ]
 }
