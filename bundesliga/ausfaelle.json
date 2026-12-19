@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-18",
- "aktualisiert": "2026-12-18T19:42:00+01:00",
+ "aktualisiert": "2026-12-19T14:45:00+01:00",
  "gueltig_ab": "2026-12-18",
  "gueltig_bis": "2026-12-20",
  "spieltag": 14,
@@ -28,7 +28,8 @@
   "https://www.uefa.com/uefaconferenceleague/clubs/59880--freiburg/matches/",
   "https://www.bundesliga.com/de/champions-league/spieltag/2026-2027/6",
   "https://www.dfb.de/maenner/wettbewerbe/dfb-pokal/wettbewerbsinformationen",
-  "https://www.sportschau.de/fussball/bundesliga/bayern-mit-olise-und-gnabry-gegen-bremen,spielbericht-bayern-muenchen-werder-bremen-112.html"
+  "https://www.sportschau.de/fussball/bundesliga/bayern-mit-olise-und-gnabry-gegen-bremen,spielbericht-bayern-muenchen-werder-bremen-112.html",
+  "https://bulinews.com/confirmed-lineups-bayer-leverkusen-eintracht-frankfurt"
  ],
  "teams": [
   {
@@ -265,8 +266,8 @@
     "leverkusen"
    ],
    "tore": 32,
-   "angriff": 0.02,
-   "abwehr": 0.01,
+   "angriff": 0.03,
+   "abwehr": 0.03,
    "xg": {
     "xg": 29.9,
     "xga": 18.3,
@@ -297,7 +298,7 @@
      "rolle": "Ersatz",
      "tore": 0,
      "vorlagen": 0,
-     "abzug": 0.0
+     "abzug": 0
     },
     {
      "name": "Kennet Eichhorn",
@@ -307,8 +308,31 @@
      "tore": 0,
      "vorlagen": 0,
      "abzug": 0.0
+    },
+    {
+     "name": "Loïc Badé",
+     "pos": "IV",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.01
+    },
+    {
+     "name": "Christian Kofane",
+     "pos": "Sturm",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.01
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-12-19T14:45:00+01:00",
+    "quelle": "bulinews.com",
+    "gegner": "Eintracht Frankfurt"
+   }
   },
   {
    "name": "RB Leipzig",
@@ -407,8 +431,8 @@
     "frankfurt"
    ],
    "tore": 22,
-   "angriff": 0,
-   "abwehr": 0.06,
+   "angriff": 0.01,
+   "abwehr": 0.09,
    "xg": {
     "xg": 22.3,
     "xga": 22.7,
@@ -424,8 +448,31 @@
      "tore": 0,
      "vorlagen": 2,
      "abzug": 0.06
+    },
+    {
+     "name": "Noah Atubolu",
+     "pos": "Tor",
+     "grund": "krank (Erkältung)",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.03
+    },
+    {
+     "name": "Younes Ebnoutalib",
+     "pos": "Sturm",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.01
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-12-19T14:45:00+01:00",
+    "quelle": "bulinews.com",
+    "gegner": "Bayer 04 Leverkusen"
+   }
   },
   {
    "name": "SC Freiburg",
