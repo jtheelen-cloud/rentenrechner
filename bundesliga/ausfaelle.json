@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-18",
- "aktualisiert": "2026-12-19T14:45:00+01:00",
+ "aktualisiert": "2026-12-19T14:46:00+01:00",
  "gueltig_ab": "2026-12-18",
  "gueltig_bis": "2026-12-20",
  "spieltag": 14,
@@ -29,7 +29,8 @@
   "https://www.bundesliga.com/de/champions-league/spieltag/2026-2027/6",
   "https://www.dfb.de/maenner/wettbewerbe/dfb-pokal/wettbewerbsinformationen",
   "https://www.sportschau.de/fussball/bundesliga/bayern-mit-olise-und-gnabry-gegen-bremen,spielbericht-bayern-muenchen-werder-bremen-112.html",
-  "https://bulinews.com/confirmed-lineups-bayer-leverkusen-eintracht-frankfurt"
+  "https://bulinews.com/confirmed-lineups-bayer-leverkusen-eintracht-frankfurt",
+  "https://bulinews.com/confirmed-lineups-mainz-05-1-koln"
  ],
  "teams": [
   {
@@ -816,8 +817,8 @@
     "mainz"
    ],
    "tore": 25,
-   "angriff": 0.01,
-   "abwehr": 0.04,
+   "angriff": 0.03,
+   "abwehr": 0.06,
    "xg": {
     "xg": 22.1,
     "xga": 21.5,
@@ -841,7 +842,7 @@
      "rolle": "Ersatz",
      "tore": 0,
      "vorlagen": 0,
-     "abzug": 0.0
+     "abzug": 0
     },
     {
      "name": "Kaishu Sano",
@@ -851,8 +852,31 @@
      "tore": 0,
      "vorlagen": 2,
      "abzug": 0.03
+    },
+    {
+     "name": "Anthony Caci",
+     "pos": "AV",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.01
+    },
+    {
+     "name": "Ransford Königsdörffer",
+     "pos": "Sturm",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.01
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-12-19T14:46:00+01:00",
+    "quelle": "bulinews.com",
+    "gegner": "1. FC Köln"
+   }
   },
   {
    "name": "Borussia Mönchengladbach",
@@ -984,7 +1008,7 @@
     "koeln"
    ],
    "tore": 20,
-   "angriff": 0.08,
+   "angriff": 0.09,
    "abwehr": 0.07,
    "xg": {
     "xg": 22.5,
@@ -1045,7 +1069,7 @@
      "rolle": "Ersatz",
      "tore": 0,
      "vorlagen": 0,
-     "abzug": 0.0
+     "abzug": 0
     },
     {
      "name": "Rav van den Berg",
@@ -1054,9 +1078,23 @@
      "rolle": "Ersatz",
      "tore": 0,
      "vorlagen": 0,
-     "abzug": 0.0
+     "abzug": 0
+    },
+    {
+     "name": "Linton Maina",
+     "pos": "Flügel",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.01
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-12-19T14:46:00+01:00",
+    "quelle": "bulinews.com",
+    "gegner": "1. FSV Mainz 05"
+   }
   },
   {
    "name": "FC Schalke 04",
