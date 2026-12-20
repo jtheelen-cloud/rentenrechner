@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-18",
- "aktualisiert": "2026-12-19T17:43:00+01:00",
+ "aktualisiert": "2026-12-20T14:43:00+01:00",
  "gueltig_ab": "2026-12-18",
  "gueltig_bis": "2026-12-20",
  "spieltag": 14,
@@ -33,7 +33,8 @@
   "https://bulinews.com/confirmed-lineups-mainz-05-1-koln",
   "https://bulinews.com/confirmed-lineups-augsburg-paderborn",
   "https://bulinews.com/confirmed-lineups-elversberg-hamburger",
-  "https://sports.yahoo.com/soccer/articles/confirmed-lineups-rb-leipzig-vs-163000404.html"
+  "https://sports.yahoo.com/soccer/articles/confirmed-lineups-rb-leipzig-vs-163000404.html",
+  "https://www.whoscored.com/news/oxFdxY9nI0-9u38cB62Q7w/show/freiburg-vs-vfb-stuttgart-confirmed-lineups"
  ],
  "teams": [
   {
@@ -408,8 +409,8 @@
     "stuttgart"
    ],
    "tore": 21,
-   "angriff": 0.01,
-   "abwehr": 0.1,
+   "angriff": 0.04,
+   "abwehr": 0.12,
    "xg": {
     "xg": 25.2,
     "xga": 25.7,
@@ -445,8 +446,40 @@
      "tore": 0,
      "vorlagen": 0,
      "abzug": 0.01
+    },
+    {
+     "name": "Dan-Axel Zagadou",
+     "pos": "IV",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.01
+    },
+    {
+     "name": "Nikolas Nartey",
+     "pos": "ZM",
+     "grund": "nicht im Kader",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.03
+    },
+    {
+     "name": "Dženan Pejčinović",
+     "pos": "Sturm",
+     "grund": "auf der Bank",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.01
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-12-20T14:43:00+01:00",
+    "quelle": "WhoScored",
+    "gegner": "SC Freiburg"
+   }
   },
   {
    "name": "Eintracht Frankfurt",
@@ -541,12 +574,12 @@
      "rolle": "Ersatz",
      "tore": 0,
      "vorlagen": 0,
-     "abzug": 0.0
+     "abzug": 0
     },
     {
      "name": "Igor Matanović",
      "pos": "Sturm",
-     "grund": "fraglich (Schlag auf den Fuß)",
+     "grund": "auf der Bank",
      "rolle": "Leistungsträger",
      "tore": 8,
      "vorlagen": 1,
@@ -555,13 +588,18 @@
     {
      "name": "Jordy Makengo",
      "pos": "AV",
-     "grund": "fraglich (nicht ganz fit)",
+     "grund": "auf der Bank",
      "rolle": "Stammspieler",
      "tore": 0,
      "vorlagen": 2,
      "abzug": 0.01
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-12-20T14:43:00+01:00",
+    "quelle": "WhoScored",
+    "gegner": "VfB Stuttgart"
+   }
   },
   {
    "name": "TSG Hoffenheim",
