@@ -1,6 +1,6 @@
 {
  "stand": "2026-12-18",
- "aktualisiert": "2026-12-20T16:40:00+01:00",
+ "aktualisiert": "2026-12-20T18:38:00+01:00",
  "gueltig_ab": "2026-12-18",
  "gueltig_bis": "2026-12-20",
  "spieltag": 14,
@@ -35,7 +35,8 @@
   "https://bulinews.com/confirmed-lineups-elversberg-hamburger",
   "https://sports.yahoo.com/soccer/articles/confirmed-lineups-rb-leipzig-vs-163000404.html",
   "https://www.whoscored.com/news/oxFdxY9nI0-9u38cB62Q7w/show/freiburg-vs-vfb-stuttgart-confirmed-lineups",
-  "https://bulinews.com/confirmed-lineups-1-union-berlin-tsg-hoffenheim"
+  "https://bulinews.com/confirmed-lineups-1-union-berlin-tsg-hoffenheim",
+  "https://bulinews.com/confirmed-lineups-schalke-04-borussia-monchengladbach"
  ],
  "teams": [
   {
@@ -974,7 +975,7 @@
    ],
    "tore": 18,
    "angriff": 0.06,
-   "abwehr": 0.06,
+   "abwehr": 0.07,
    "xg": {
     "xg": 18.8,
     "xga": 28.8,
@@ -1012,22 +1013,27 @@
     {
      "name": "Philipp Sander",
      "pos": "DM",
-     "grund": "fraglich (krank)",
+     "grund": "krank",
      "rolle": "Leistungsträger",
      "tore": 0,
      "vorlagen": 0,
-     "abzug": 0.03
+     "abzug": 0.06
     },
     {
-     "name": "Franck Honorat",
-     "pos": "Flügel",
-     "grund": "fraglich (Balltreffer ins Gesicht)",
-     "rolle": "Leistungsträger",
-     "tore": 2,
-     "vorlagen": 2,
-     "abzug": 0.04
+     "name": "Shuto Machino",
+     "pos": "Sturm",
+     "grund": "geschont",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.03
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-12-20T18:38:00+01:00",
+    "quelle": "bulinews (Confirmed lineups)",
+    "gegner": "FC Schalke 04"
+   }
   },
   {
    "name": "1. FC Union Berlin",
@@ -1215,7 +1221,7 @@
    ],
    "tore": 9,
    "angriff": 0.01,
-   "abwehr": 0.01,
+   "abwehr": 0.07,
    "xg": {
     "xg": 15.6,
     "xga": 28.4,
@@ -1257,9 +1263,32 @@
      "rolle": "Ersatz",
      "tore": 0,
      "vorlagen": 0,
-     "abzug": 0.0
+     "abzug": 0
+    },
+    {
+     "name": "Robin Gosens",
+     "pos": "AV",
+     "grund": "verletzt (Knieprobleme)",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.03
+    },
+    {
+     "name": "Vitalie Becker",
+     "pos": "AV",
+     "grund": "krank",
+     "rolle": "Stammspieler",
+     "tore": 0,
+     "vorlagen": 0,
+     "abzug": 0.03
     }
-   ]
+   ],
+   "aufstellung": {
+    "zeit": "2026-12-20T18:38:00+01:00",
+    "quelle": "bulinews (Confirmed lineups)",
+    "gegner": "Borussia Mönchengladbach"
+   }
   },
   {
    "name": "SC Paderborn 07",
