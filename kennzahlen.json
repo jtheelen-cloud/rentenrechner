@@ -1,6 +1,6 @@
 {
- "stand": "Dezember 2026",
- "steuerjahr": 2026,
+ "stand": "Januar 2027",
+ "steuerjahr": 2027,
  "est": {
   "gfb": 12348,
   "z2": 17799,
@@ -100,16 +100,16 @@
  },
  "pv": {
   "mitKind": 0.036,
-  "kinderlos": 0.042,
+  "kinderlos": 0.045,
   "abschlagJeKind": 0.0025,
-  "anZuschlagKinderlos": 0.006
+  "anZuschlagKinderlos": 0.009
  },
  "sv": {
   "rv": 0.186,
   "alv": 0.026,
-  "bbgRv": 8450,
-  "bbgKv": 5812.5,
-  "durchschnittsentgelt": 51944
+  "bbgRv": 8850,
+  "bbgKv": 6375,
+  "durchschnittsentgelt": 53452
  },
  "rentenwert": 42.52,
  "abschlagMonat": 0.003,
@@ -215,11 +215,11 @@
   ],
   [
    "AOK Hessen",
-   0.0298
+   0.0318
   ],
   [
    "AOK Niedersachsen",
-   0.0298
+   0.0279
   ],
   [
    "AOK Nordost",
@@ -231,11 +231,11 @@
   ],
   [
    "AOK Plus",
-   0.031
+   0.0338
   ],
   [
    "AOK Rheinland-Pfalz/Saarland",
-   0.0247
+   0.0268
   ],
   [
    "AOK Rheinland/Hamburg",
@@ -251,7 +251,7 @@
   ],
   [
    "BAHN BKK",
-   0.0365
+   0.031
   ],
   [
    "BARMER",
@@ -263,11 +263,11 @@
   ],
   [
    "BIG direkt gesund",
-   0.0369
+   0.0339
   ],
   [
    "BKK 24",
-   0.0439
+   0.0384
   ],
   [
    "BKK Akzo Nobel",
@@ -287,15 +287,15 @@
   ],
   [
    "BKK exklusiv",
-   0.0349
+   0.0319
   ],
   [
    "BKK Faber-Castell & Partner",
-   0.0248
+   0.0278
   ],
   [
    "BKK firmus",
-   0.0218
+   0.0248
   ],
   [
    "BKK Freudenberg",
@@ -315,15 +315,11 @@
   ],
   [
    "BKK Melitta HMR",
-   0.039
+   0.036
   ],
   [
    "BKK PFAFF",
    0.0278
-  ],
-  [
-   "BKK Pfalz",
-   0.039
   ],
   [
    "BKK ProVita",
@@ -331,11 +327,11 @@
   ],
   [
    "BKK Public",
-   0.025
+   0.028
   ],
   [
    "BKK SBH",
-   0.0279
+   0.0329
   ],
   [
    "BKK Scheufelen",
@@ -347,11 +343,11 @@
   ],
   [
    "BKK VDN",
-   0.0319
+   0.0359
   ],
   [
    "BKK VerbundPlus",
-   0.0389
+   0.0359
   ],
   [
    "BKK Werra-Meissner",
@@ -383,7 +379,7 @@
   ],
   [
    "energie-BKK",
-   0.0398
+   0.0364
   ],
   [
    "Heimat Krankenkasse",
@@ -419,11 +415,11 @@
   ],
   [
    "Knappschaft",
-   0.043
+   0.035
   ],
   [
    "mhplus Krankenkasse",
-   0.0386
+   0.0354
   ],
   [
    "mkk - meine krankenkasse",
@@ -431,7 +427,7 @@
   ],
   [
    "Mobil Krankenkasse",
-   0.0389
+   0.0369
   ],
   [
    "Novitas BKK",
@@ -439,7 +435,7 @@
   ],
   [
    "Pronova BKK",
-   0.037
+   0.036
   ],
   [
    "R+V BKK",
@@ -451,7 +447,7 @@
   ],
   [
    "SBK",
-   0.038
+   0.0329
   ],
   [
    "SECURVITA",
@@ -467,19 +463,19 @@
   ],
   [
    "TUI BKK",
-   0.025
+   0.027
   ],
   [
    "VIACTIV Krankenkasse",
-   0.0419
+   0.0389
   ],
   [
    "vivida bkk",
-   0.0379
+   0.0359
   ],
   [
    "WMF BKK",
-   0.0285
+   0.0325
   ],
   [
    "ZF BKK",
@@ -491,11 +487,11 @@
   "§ 22 EStG",
   "§ 33b EStG",
   "§ 3 Nr. 21 EStG (Aktivrente)",
-  "SGB V/XI Beitragssätze 2026",
-  "SV-Rechengrößenverordnung 2026",
+  "SGB V/XI Beitragssätze 2027 (Pflegeneuordnungsgesetz, BGBl. 2026 I Nr. 438)",
+  "SV-Rechengrößenverordnung 2027",
   "Rentenwertbestimmungsverordnung 2026",
   "§§ 35–38, 50, 51, 77, 235–236b SGB VI",
   "§ 147 SGB III",
-  "krankenkassen.de Zusatzbeiträge 2026"
+  "krankenkassen.de Zusatzbeiträge 2027"
  ]
 }

@@ -1,12 +1,12 @@
 {
- "stand": "Dezember 2026",
+ "stand": "Januar 2027",
  "bereich": "Nordwestdeutsche Eisen- und Stahlindustrie (IG Metall)",
  "aktuell": [
   {
    "t": "Laufende Tarifrunde 2026/27",
-   "x": "Die IG Metall fordert 5 % mehr Lohn und Gehalt für 12 Monate. Die Ausbildungsvergütungen sollen auf das Niveau der Metall- und Elektroindustrie steigen (je nach Ausbildungsjahr bis zu 150 € mehr). Außerdem sollen die Tarifverträge zur Beschäftigungssicherung und zu Werkverträgen verlängert werden. Der Arbeitgeberverband Stahl lehnt die Forderung ab. Erste Verhandlung: 18. Dezember 2026, zweite Verhandlung: 12. Januar 2027. Die Friedenspflicht endet in der Nacht zum 1. Januar 2027 – Warnstreiks sind erst danach möglich.",
-   "q": "IG Metall",
-   "u": "https://www.igmetall.de/tarif/tarifrunden/eisen-und-stahl/stahl-tarifrunde-2026"
+   "x": "Die IG Metall fordert 5 % mehr Lohn und Gehalt für 12 Monate; die Ausbildungsvergütungen sollen auf das Niveau der Metall- und Elektroindustrie steigen. In der ersten Verhandlung am 18. Dezember 2026 in Düsseldorf haben die Arbeitgeber ein Angebot vorgelegt: +1,6 % ab 1. Mai 2027 und weitere +1,7 % ab 1. März 2028 bei 24 Monaten Laufzeit – verbunden mit Forderungen nach flexibleren Arbeitszeiten und Verschlechterungen für kranke und ältere Beschäftigte. Die IG Metall hat das Angebot als unzureichend zurückgewiesen; ohne deutlich verbessertes Angebot werde es keinen Abschluss geben. Zweite Verhandlung: 12. Januar 2027. Die Friedenspflicht ist am 31. Dezember 2026 ausgelaufen – Warnstreiks sind seit dem 1. Januar 2027 möglich.",
+   "q": "DGB-Tarifmeldung vom 21. Dezember 2026",
+   "u": "https://www.dgb.de/service/weiterer-service/tarifmeldungen/tarifmeldung/ig-metall-weist-arbeitgeber-angebot-fuer-stahlindustrie-zurueck/"
   }
  ],
  "abschluesse": [
@@ -248,20 +248,20 @@
   ]
  },
  "gesetz": {
-  "stand": "2026",
-  "mindestlohn": "13,90",
-  "mindestlohn_q": "MiLoG, Mindestlohnanpassungsverordnung",
+  "stand": "2027",
+  "mindestlohn": "14,60",
+  "mindestlohn_q": "MiLoG, Fünfte Mindestlohnanpassungsverordnung",
   "miav": [
-   "724",
-   "854",
-   "977",
-   "1.014"
+   "764",
+   "902",
+   "1.031",
+   "1.070"
   ],
-  "miav_q": "§ 17 BBiG, Mindestausbildungsvergütung für Ausbildungsbeginn 2026",
-  "u": "https://www.dgb.de/service/ratgeber/mindestausbildungsverguetung/"
+  "miav_q": "§ 17 BBiG, Mindestausbildungsvergütung für Ausbildungsbeginn 2027",
+  "u": "https://www.gesetze-im-internet.de/bbimindvergfbek_2027/BJNR11F0A0026.html"
  },
  "wirtschaft": {
-  "stand": "Dezember 2026",
+  "stand": "Januar 2027",
   "quelle": "Statistisches Bundesamt (Destatis)",
   "inflation": {
    "monat": "November 2026",
@@ -270,8 +270,8 @@
    "kern": "2,2",
    "energie": "9,6",
    "nahrung": "0,8",
-   "vorlaeufig": true,
-   "u": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html"
+   "vorlaeufig": false,
+   "u": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html"
   },
   "jahre": [
    [
